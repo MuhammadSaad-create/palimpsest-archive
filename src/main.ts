@@ -26,6 +26,7 @@ import { collectDefaultMetrics, register, Histogram } from "prom-client";
 import { init, db, Ledger } from "./store";
 import { Command, Login } from "./folio";
 import {
+  frozen,
   collection,
   model,
   recommend,
@@ -78,7 +79,11 @@ class Session {
 class Public {
   @Get("health") async health() {
     await db.query("SELECT 1");
-    return { ok: true, node: hostname() };
+    return {
+      ok: true,
+      release: process.env.RELEASE_ID || "local",
+      node: process.env.INSTANCE_ID || hostname(),
+    };
   }
   @Get("metrics")
   @Header("Content-Type", "text/plain; version=0.0.4")
@@ -109,27 +114,43 @@ class ConsoleApi {
     @Param("id") id: string,
     @Query("at") at?: string,
   ) {
-    return recommend(
-      await this.ledger.read(id, at === undefined ? undefined : Number(at)),
+    const state = await this.ledger.read(
+      id,
+      at === undefined ? undefined : Number(at),
     );
+    return frozen(state.archive, () => recommend(state));
   }
   @Get("folio/:id/analysis") async analysis(
     @Param("id") id: string,
     @Query("at") at?: string,
     @Query("omit") omit?: string,
+    @Query("allowance") allowance?: string,
   ) {
     const s = await this.ledger.read(
       id,
       at === undefined ? undefined : Number(at),
     );
-    return analyse(s.readings.filter((r: Reading) => r.test !== omit));
+    if (allowance !== undefined && !/^([0-9]|1[0-2])$/.test(allowance))
+      throw new BadRequestException();
+    return frozen(s.archive, () =>
+      analyse(
+        s.readings.filter((r: Reading) => r.test !== omit),
+        allowance === undefined ? undefined : Number(allowance),
+      ),
+    );
   }
   @Post("folio/:id/check") async check(
     @Param("id") id: string,
     @Body() input: { key: string },
+    @Query("at") at?: string,
   ) {
-    const s = await this.ledger.read(id);
-    return inspect(input.key, s.readings);
+    if (typeof input?.key !== "string" || Object.keys(input).length !== 1)
+      throw new BadRequestException();
+    const s = await this.ledger.read(
+      id,
+      at === undefined ? undefined : Number(at),
+    );
+    return frozen(s.archive, () => inspect(input.key, s.readings));
   }
   @Get("folio/:id") state(@Param("id") id: string, @Query("at") at?: string) {
     return this.ledger.read(id, at === undefined ? undefined : Number(at));
@@ -161,7 +182,7 @@ async function main() {
     const request = randomUUID(),
       stop = latency.startTimer();
     res.setHeader("X-Request-Id", request);
-    res.setHeader("X-Node", hostname());
+    res.setHeader("X-Node", process.env.INSTANCE_ID || hostname());
     res.on("finish", () => {
       const seconds = stop({
         method: req.method,
@@ -170,7 +191,9 @@ async function main() {
       console.log(
         JSON.stringify({
           request,
-          node: hostname(),
+          at: new Date().toISOString(),
+          commandKey: req.body?.action ? req.body.key : undefined,
+          node: process.env.INSTANCE_ID || hostname(),
           method: req.method,
           path: req.path,
           status: res.statusCode,
@@ -178,6 +201,13 @@ async function main() {
         }),
       );
     });
+    if (
+      req.query.at !== undefined &&
+      (typeof req.query.at !== "string" || !/^\d+$/.test(req.query.at))
+    )
+      return res
+        .status(400)
+        .json({ message: "Invalid version", statusCode: 400 });
     next();
   });
   app.use(files("public"));

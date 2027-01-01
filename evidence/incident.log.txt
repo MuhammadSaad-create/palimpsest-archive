@@ -1,0 +1,2 @@
+2027/01/01 11:14:10 [error] 114#0: *1349 recv() failed (104: Connection reset by peer) while reading response header from upstream, client: 127.0.0.1, server: , request: "POST /api/folio/load-1798784048883-210 HTTP/1.1", upstream: "http://127.0.0.1:3001/api/folio/load-1798784048883-210", host: "127.0.0.1:18080"
+/tmp/apilog:{"request":"b1809732-417e-4b6b-8ae7-a29bdbbbfea9","at":"2027-01-01T06:14:17.930Z","node":"east","method":"GET","path":"/api/folio/load-1798784048883-210/events","status":200,"seconds":0.004417018}

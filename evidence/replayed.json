@@ -1,0 +1,555 @@
+{
+  "archive": {
+    "collection": {
+      "name": "The Flood Depositions",
+      "length": 6,
+      "budget": 4,
+      "allowance": 1,
+      "fragments": [
+        {
+          "id": "A",
+          "words": "At dawn,",
+          "slots": [
+            0
+          ],
+          "marks": "^a",
+          "ink": 12,
+          "fibres": 21,
+          "level": 2,
+          "turn": false
+        },
+        {
+          "id": "B",
+          "words": "At dusk,",
+          "slots": [
+            0
+          ],
+          "marks": "^b",
+          "ink": 71,
+          "fibres": 79,
+          "level": 17,
+          "turn": false
+        },
+        {
+          "id": "Q",
+          "words": "the queen",
+          "slots": [
+            1
+          ],
+          "marks": "?x",
+          "ink": 20,
+          "fibres": 28,
+          "level": 3,
+          "turn": false
+        },
+        {
+          "id": "W",
+          "words": "the warden",
+          "slots": [
+            1
+          ],
+          "marks": "?x",
+          "ink": 74,
+          "fibres": 56,
+          "level": 16,
+          "turn": false
+        },
+        {
+          "id": "D",
+          "words": "did",
+          "slots": [
+            2
+          ],
+          "marks": "x?",
+          "ink": 36,
+          "fibres": 18,
+          "level": 9,
+          "turn": true
+        },
+        {
+          "id": "E",
+          "words": "did",
+          "slots": [
+            2
+          ],
+          "marks": "x?",
+          "ink": 57,
+          "fibres": 41,
+          "level": 12,
+          "turn": true
+        },
+        {
+          "id": "N",
+          "words": "not",
+          "slots": [
+            3
+          ],
+          "marks": "?z",
+          "ink": 52,
+          "fibres": 63,
+          "level": 14,
+          "turn": false
+        },
+        {
+          "id": "I",
+          "words": "indeed",
+          "slots": [
+            3
+          ],
+          "marks": "?z",
+          "ink": 31,
+          "fibres": 27,
+          "level": 10,
+          "turn": false
+        },
+        {
+          "id": "O",
+          "words": "order",
+          "slots": [
+            4
+          ],
+          "marks": "z?",
+          "ink": 44,
+          "fibres": 37,
+          "level": 11,
+          "turn": true
+        },
+        {
+          "id": "P",
+          "words": "order",
+          "slots": [
+            4
+          ],
+          "marks": "z?",
+          "ink": 64,
+          "fibres": 71,
+          "level": 20,
+          "turn": true
+        },
+        {
+          "id": "G",
+          "words": "the gates opened.",
+          "slots": [
+            5
+          ],
+          "marks": "r$",
+          "ink": 63,
+          "fibres": 59,
+          "level": 16,
+          "turn": false
+        },
+        {
+          "id": "H",
+          "words": "the gates opened.",
+          "slots": [
+            5
+          ],
+          "marks": "s$",
+          "ink": 17,
+          "fibres": 26,
+          "level": 6,
+          "turn": false
+        }
+      ],
+      "cards": [
+        {
+          "box": "Ochre",
+          "yes": true,
+          "kind": "same",
+          "a": "D",
+          "b": "Q"
+        },
+        {
+          "box": "Ochre",
+          "yes": false,
+          "kind": "turned",
+          "a": "D",
+          "b": ""
+        },
+        {
+          "box": "Slate",
+          "yes": true,
+          "kind": "same",
+          "a": "N",
+          "b": "G"
+        },
+        {
+          "box": "Slate",
+          "yes": true,
+          "kind": "same",
+          "a": "P",
+          "b": "G"
+        },
+        {
+          "box": "Reed",
+          "yes": true,
+          "kind": "upper",
+          "a": "E",
+          "b": ""
+        },
+        {
+          "box": "Reed",
+          "yes": false,
+          "kind": "turned",
+          "a": "O",
+          "b": ""
+        }
+      ],
+      "tests": [
+        {
+          "id": "T1",
+          "cost": 2,
+          "patches": [
+            "Q1",
+            "D1"
+          ],
+          "kind": "same",
+          "a": "Q",
+          "b": "D"
+        },
+        {
+          "id": "T2",
+          "cost": 2,
+          "patches": [
+            "D2",
+            "N1"
+          ],
+          "kind": "same",
+          "a": "D",
+          "b": "N"
+        },
+        {
+          "id": "T3",
+          "cost": 1,
+          "patches": [
+            "D1"
+          ],
+          "kind": "upper",
+          "a": "D",
+          "b": ""
+        },
+        {
+          "id": "T4",
+          "cost": 1,
+          "patches": [
+            "N1",
+            "O1"
+          ],
+          "kind": "same",
+          "a": "N",
+          "b": "O"
+        },
+        {
+          "id": "T5",
+          "cost": 2,
+          "patches": [
+            "Q1",
+            "O2"
+          ],
+          "kind": "same",
+          "a": "Q",
+          "b": "O"
+        },
+        {
+          "id": "T6",
+          "cost": 1,
+          "patches": [
+            "W1"
+          ],
+          "kind": "upper",
+          "a": "W",
+          "b": ""
+        },
+        {
+          "id": "T7",
+          "cost": 1,
+          "patches": [
+            "E1"
+          ],
+          "kind": "turned",
+          "a": "E",
+          "b": ""
+        },
+        {
+          "id": "T8",
+          "cost": 2,
+          "patches": [
+            "G1",
+            "I1"
+          ],
+          "kind": "same",
+          "a": "G",
+          "b": "I"
+        },
+        {
+          "id": "T9",
+          "cost": 1,
+          "patches": [
+            "P1"
+          ],
+          "kind": "upper",
+          "a": "P",
+          "b": ""
+        }
+      ]
+    },
+    "model": {
+      "version": "logit-2",
+      "source": "data/archive.json",
+      "batches": "1-75",
+      "features": [
+        "bias",
+        "ink/100",
+        "fibres/100",
+        "gap/25"
+      ],
+      "epochs": 160,
+      "rate": 0.025,
+      "order": "file",
+      "w": [
+        -2.9197791554189574,
+        4.004478146755361,
+        3.3840057906993364,
+        -2.2948554640453165
+      ],
+      "developmentBrier": 0.18463799526430325,
+      "trainingRows": 1350
+    }
+  },
+  "phase": "Published",
+  "version": 7,
+  "pending": "",
+  "budget": 1,
+  "readings": [
+    {
+      "test": "T4",
+      "answer": "yes",
+      "revision": 1
+    },
+    {
+      "test": "T5",
+      "answer": "no",
+      "revision": 1
+    }
+  ],
+  "modelRevision": "logit-2",
+  "collectionRevision": "167600ea3a2f",
+  "freePatches": [
+    "D1",
+    "D2",
+    "W1",
+    "E1",
+    "G1",
+    "I1",
+    "P1"
+  ],
+  "label": "Affirmed · Evidence: T4, T5. This describes the surviving texts. It does not establish who gave the order.",
+  "available": [],
+  "finding": {
+    "verdict": "Affirmed",
+    "transcriptions": 1,
+    "proof": {
+      "minimum": {
+        "tests": [
+          "T4",
+          "T5"
+        ],
+        "checked": [
+          1,
+          2,
+          1
+        ],
+        "total": 4,
+        "denials": 0
+      }
+    },
+    "constant": {
+      "denial": 0,
+      "first": [
+        "A+.W+.E+.N+.O+.G+/B+.Q+.D+.I+.P+.H+",
+        "A+.W+.E+.N+.O+.H+/B+.Q+.D+.I+.P+.G+",
+        "A+.W+.E-.N+.O+.G+/B+.Q+.D+.I+.P+.H+",
+        "A+.W+.E-.N+.O+.H+/B+.Q+.D+.I+.P+.G+"
+      ]
+    },
+    "witnesses": [
+      {
+        "key": "A+.W+.E+.N+.O+.H+/B+.Q+.D+.I+.P+.G+",
+        "names": [
+          [
+            "A+",
+            "W+",
+            "E+",
+            "N+",
+            "O+",
+            "H+"
+          ],
+          [
+            "B+",
+            "Q+",
+            "D+",
+            "I+",
+            "P+",
+            "G+"
+          ]
+        ],
+        "denied": false,
+        "rejected": [
+          "Slate"
+        ],
+        "boxes": {
+          "Slate": [
+            {
+              "box": "Slate",
+              "yes": true,
+              "kind": "same",
+              "a": "N",
+              "b": "G"
+            }
+          ]
+        },
+        "score": -2.69044781578767,
+        "seams": [
+          {
+            "from": "A",
+            "to": "W",
+            "ink": 38,
+            "fibres": 65,
+            "gap": 14,
+            "p": 0.3814041079791924
+          },
+          {
+            "from": "W",
+            "to": "E",
+            "ink": 83,
+            "fibres": 85,
+            "gap": 4,
+            "p": 0.9484934428953579
+          },
+          {
+            "from": "E",
+            "to": "N",
+            "ink": 95,
+            "fibres": 78,
+            "gap": 2,
+            "p": 0.9657894298407902
+          },
+          {
+            "from": "N",
+            "to": "O",
+            "ink": 92,
+            "fibres": 74,
+            "gap": 3,
+            "p": 0.9522624495182643
+          },
+          {
+            "from": "O",
+            "to": "H",
+            "ink": 73,
+            "fibres": 89,
+            "gap": 5,
+            "p": 0.927994543538274
+          },
+          {
+            "from": "B",
+            "to": "Q",
+            "ink": 49,
+            "fibres": 49,
+            "gap": 14,
+            "p": 0.35788836058132195
+          },
+          {
+            "from": "Q",
+            "to": "D",
+            "ink": 84,
+            "fibres": 90,
+            "gap": 6,
+            "p": 0.9497325366235478
+          },
+          {
+            "from": "D",
+            "to": "I",
+            "ink": 95,
+            "fibres": 91,
+            "gap": 1,
+            "p": 0.9796103233063674
+          },
+          {
+            "from": "I",
+            "to": "P",
+            "ink": 67,
+            "fibres": 56,
+            "gap": 10,
+            "p": 0.6770663216254672
+          },
+          {
+            "from": "P",
+            "to": "G",
+            "ink": 99,
+            "fibres": 88,
+            "gap": 4,
+            "p": 0.9748003464668707
+          }
+        ],
+        "lines": [
+          "At dawn, the warden did not order the gates opened.",
+          "At dusk, the queen did indeed order the gates opened."
+        ],
+        "answers": {
+          "T1": "yes",
+          "T2": "no",
+          "T3": "no",
+          "T4": "yes",
+          "T5": "no",
+          "T6": "yes",
+          "T7": "no",
+          "T8": "yes",
+          "T9": "no"
+        }
+      }
+    ],
+    "negative": 0,
+    "positive": 4,
+    "pairs": 0,
+    "total": 4,
+    "confidence": 0,
+    "candidates": [
+      {
+        "key": "A+.W+.E+.N+.O+.H+/B+.Q+.D+.I+.P+.G+",
+        "score": -2.69044781578767,
+        "denied": false,
+        "lines": [
+          "At dawn, the warden did not order the gates opened.",
+          "At dusk, the queen did indeed order the gates opened."
+        ]
+      },
+      {
+        "key": "A+.W+.E-.N+.O+.H+/B+.Q+.D+.I+.P+.G+",
+        "score": -2.69044781578767,
+        "denied": false,
+        "lines": [
+          "At dawn, the warden did not order the gates opened.",
+          "At dusk, the queen did indeed order the gates opened."
+        ]
+      },
+      {
+        "key": "A+.W+.E+.N+.O+.G+/B+.Q+.D+.I+.P+.H+",
+        "score": -3.4786707434931587,
+        "denied": false,
+        "lines": [
+          "At dawn, the warden did not order the gates opened.",
+          "At dusk, the queen did indeed order the gates opened."
+        ]
+      },
+      {
+        "key": "A+.W+.E-.N+.O+.G+/B+.Q+.D+.I+.P+.H+",
+        "score": -3.4786707434931587,
+        "denied": false,
+        "lines": [
+          "At dawn, the warden did not order the gates opened.",
+          "At dusk, the queen did indeed order the gates opened."
+        ]
+      }
+    ]
+  }
+}

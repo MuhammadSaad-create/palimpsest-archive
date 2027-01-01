@@ -1,0 +1,222 @@
+{
+  "development": {
+    "constant": {
+      "n": 270,
+      "brier": 0.24509245541838098,
+      "bands": [
+        {
+          "lower": 0,
+          "n": 0,
+          "predicted": null,
+          "observed": null
+        },
+        {
+          "lower": 0.2,
+          "n": 0,
+          "predicted": null,
+          "observed": null
+        },
+        {
+          "lower": 0.4,
+          "n": 270,
+          "predicted": 0.4362962962962942,
+          "observed": 0.42962962962962964
+        },
+        {
+          "lower": 0.6,
+          "n": 0,
+          "predicted": null,
+          "observed": null
+        },
+        {
+          "lower": 0.8,
+          "n": 0,
+          "predicted": null,
+          "observed": null
+        }
+      ]
+    },
+    "logit": {
+      "n": 270,
+      "brier": 0.18463799526430325,
+      "bands": [
+        {
+          "lower": 0,
+          "n": 73,
+          "predicted": 0.10294453364698342,
+          "observed": 0.1506849315068493
+        },
+        {
+          "lower": 0.2,
+          "n": 54,
+          "predicted": 0.2884661338938128,
+          "observed": 0.3333333333333333
+        },
+        {
+          "lower": 0.4,
+          "n": 53,
+          "predicted": 0.5053452841902056,
+          "observed": 0.39622641509433965
+        },
+        {
+          "lower": 0.6,
+          "n": 56,
+          "predicted": 0.6992954625386603,
+          "observed": 0.6607142857142857
+        },
+        {
+          "lower": 0.8,
+          "n": 34,
+          "predicted": 0.883599411320547,
+          "observed": 0.8529411764705882
+        }
+      ]
+    },
+    "knn31": {
+      "n": 270,
+      "brier": 0.18988707750414313,
+      "bands": [
+        {
+          "lower": 0,
+          "n": 77,
+          "predicted": 0.11059907834101378,
+          "observed": 0.16883116883116883
+        },
+        {
+          "lower": 0.2,
+          "n": 50,
+          "predicted": 0.3167741935483871,
+          "observed": 0.32
+        },
+        {
+          "lower": 0.4,
+          "n": 47,
+          "predicted": 0.5078929306794783,
+          "observed": 0.425531914893617
+        },
+        {
+          "lower": 0.6,
+          "n": 58,
+          "predicted": 0.6846496106785318,
+          "observed": 0.5862068965517241
+        },
+        {
+          "lower": 0.8,
+          "n": 38,
+          "predicted": 0.8811544991511032,
+          "observed": 0.868421052631579
+        }
+      ]
+    }
+  },
+  "final": {
+    "constant": {
+      "n": 540,
+      "brier": 0.24367681755829698,
+      "bands": [
+        {
+          "lower": 0,
+          "n": 0,
+          "predicted": null,
+          "observed": null
+        },
+        {
+          "lower": 0.2,
+          "n": 0,
+          "predicted": null,
+          "observed": null
+        },
+        {
+          "lower": 0.4,
+          "n": 540,
+          "predicted": 0.43629629629629263,
+          "observed": 0.4185185185185185
+        },
+        {
+          "lower": 0.6,
+          "n": 0,
+          "predicted": null,
+          "observed": null
+        },
+        {
+          "lower": 0.8,
+          "n": 0,
+          "predicted": null,
+          "observed": null
+        }
+      ]
+    },
+    "logit": {
+      "n": 540,
+      "brier": 0.15944521111453674,
+      "bands": [
+        {
+          "lower": 0,
+          "n": 150,
+          "predicted": 0.09894266303431289,
+          "observed": 0.07333333333333333
+        },
+        {
+          "lower": 0.2,
+          "n": 118,
+          "predicted": 0.2963386638156151,
+          "observed": 0.2542372881355932
+        },
+        {
+          "lower": 0.4,
+          "n": 96,
+          "predicted": 0.4950479666451894,
+          "observed": 0.4895833333333333
+        },
+        {
+          "lower": 0.6,
+          "n": 95,
+          "predicted": 0.7042637861045554,
+          "observed": 0.7263157894736842
+        },
+        {
+          "lower": 0.8,
+          "n": 81,
+          "predicted": 0.8966766050090509,
+          "observed": 0.8518518518518519
+        }
+      ]
+    },
+    "knn31": {
+      "n": 540,
+      "brier": 0.1695706632751378,
+      "bands": [
+        {
+          "lower": 0,
+          "n": 160,
+          "predicted": 0.11834677419354855,
+          "observed": 0.10625
+        },
+        {
+          "lower": 0.2,
+          "n": 107,
+          "predicted": 0.3047934880916492,
+          "observed": 0.2616822429906542
+        },
+        {
+          "lower": 0.4,
+          "n": 89,
+          "predicted": 0.4918448713301921,
+          "observed": 0.47191011235955055
+        },
+        {
+          "lower": 0.6,
+          "n": 104,
+          "predicted": 0.6960297766749381,
+          "observed": 0.6826923076923077
+        },
+        {
+          "lower": 0.8,
+          "n": 80,
+          "predicted": 0.8846774193548386,
+          "observed": 0.85
+        }
+      ]
+    }
+  }
+}

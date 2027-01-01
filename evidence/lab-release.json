@@ -1,0 +1,11 @@
+{
+  "id": "demo-1798784395461",
+  "h": {
+    "ok": true,
+    "release": "palimpsest-r2",
+    "node": "346acba6043b"
+  },
+  "version": 7,
+  "verdict": "Affirmed",
+  "image": "sha256:3f087dfd8d7cb6dd4d09e22df17cc442996018d09fd788ab69e259a51f195a5e"
+}

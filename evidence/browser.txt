@@ -1,0 +1,3 @@
+PASS curator authorisation
+PASS examiner evidence
+PASS historian publication and manual verification

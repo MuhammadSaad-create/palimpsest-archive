@@ -3,6 +3,7 @@
 .gitignore
 .prettierrc.yaml
 Dockerfile
+MANIFEST.txt
 README.md
 Report.docx
 Report.pdf
@@ -14,6 +15,7 @@ data/ash.json
 data/flood.json
 data/hearing.json
 data/model.json
+evidence/alerts.json
 evidence/ash-after.json
 evidence/ash-before.json
 evidence/ash-journal.json
@@ -23,17 +25,26 @@ evidence/database.json
 evidence/desk.png
 evidence/examiner.png
 evidence/flood.json
+evidence/grafana.webp
 evidence/healthy.json
+evidence/image(20270101-062339).webp
+evidence/image(20270101-062450).webp
+evidence/image(20270101-062455).webp
+evidence/image(20270101-062552).webp
 evidence/incident.log.txt
 evidence/integration.txt
 evidence/interrupted.json
 evidence/journal.json
+evidence/lab-journal.json
+evidence/lab-release.json
 evidence/model.json
 evidence/offline.txt
 evidence/oracle.json
 evidence/replayed.json
 evidence/restore.txt
 evidence/tests.txt
+evidence/windows-recovery.webp
+evidence/windows-starter.md
 ops/002.sql
 ops/Palimpsest.postman_collection.json
 ops/alerts.yml
@@ -74,4 +85,3 @@ tsconfig.json
 web/index.html
 web/main.jsx
 web/style.css
-MANIFEST.txt

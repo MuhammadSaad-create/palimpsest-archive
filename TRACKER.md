@@ -1,6 +1,6 @@
 # Release candidate R2 • acceptance board
 
-Owner for lab review and demonstration — Muhammad Saad (241892). Baseline tag starter-baseline. Latest pushed commit bcf5a6e. Confirmed branch feature/archive-release. Evidence below is from the isolated test workspace unless stated otherwise. No remote approval or successful push is assumed.
+Owner for lab review and demonstration — Muhammad Saad (241892). Baseline tag starter-baseline. R2 commit bcf5a6e, evidence commit 0762d2a. Confirmed branch feature/archive-release. Evidence below is from the isolated test workspace unless stated otherwise. No remote approval or successful push is assumed.
 
 | ID | Marks | User outcome and acceptance | Dependency | Evidence and review status |
 |---|---:|---|---|---|
@@ -9,7 +9,7 @@ Owner for lab review and demonstration — Muhammad Saad (241892). Baseline tag 
 | 03 | 20 | Student traces a command and changes an unfamiliar case | 01,02 | Live individual defence outstanding. Use Report page 1 and trace web/main.jsx to src/main.ts, store.ts, folio.ts and evidence.ts. |
 | 04 | 16 | Reader checks historical evidence, revisions and temporary comparisons | 02 | Implemented. See ash-before.json and ash-after.json. Independent reader observation and repeat pending. |
 | 05 | 14 | All desks operate on narrow and wide screens | 04 | Three Chromium journeys passed. See browser.txt, examiner.png and desk.png. Full accessibility audit pending. |
-| 06 | 14 | Operator keeps service available through replica loss | 02 | NGINX process run verified. See healthy.json, interrupted.json and incident.log.txt. Windows Docker and SingleReplica firing verified. Check recovery and Grafana. |
+| 06 | 14 | Operator keeps service available through replica loss | 02 | NGINX process run verified. See healthy.json, interrupted.json and incident.log.txt. Windows Docker and SingleReplica firing verified. Docker recovery confirmed. Grafana capture in evidence/grafana.webp. |
 | 07 | 14 | Historian proves the classification and smallest sets | 09 | Supplied hearings and synthetic cases verified with tests and independent oracle. See ash.json and flood.json. |
 | 08 | 14 | Reviewer can reproduce and promote a tested image | 01–07,09 | 42 cases passed, checks and build passed. Workflow supplied. GitHub run, scan, actual image digest, two approvals and rollback evidence pending. |
 | 09 | 12 | Conservator evaluates three methods and ranks legal seams | archive.json | Verified. See model.json in evidence, data/model.json and Report page 2. |

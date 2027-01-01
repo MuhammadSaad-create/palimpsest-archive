@@ -40,6 +40,7 @@ evidence/lab-release.json
 evidence/model.json
 evidence/offline.txt
 evidence/oracle.json
+evidence/recovery-check.json
 evidence/replayed.json
 evidence/restore.txt
 evidence/tests.txt
@@ -70,6 +71,7 @@ scripts/integration.cjs
 scripts/launch.cjs
 scripts/load.cjs
 scripts/oracle.cjs
+scripts/recovery.cjs
 scripts/rehearsal.cjs
 scripts/replay.cjs
 scripts/restore-test.cjs

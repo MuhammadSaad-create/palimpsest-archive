@@ -1,0 +1,1318 @@
+{
+  "at": "2027-01-01T06:38:22.335Z",
+  "checks": [
+    "Compared all 200 operation keys with the live journal",
+    "Restored PostgreSQL dump to a separate instance and reproduced publication",
+    "Authenticated isolated application reads the restored publication",
+    "Isolated deliberately broken candidate exited 42",
+    "Previous image restored with original publication intact"
+  ],
+  "folio": "demo-1798784395461",
+  "source": "c42c51f846789a09efbc704686bda6f439ec1cc2",
+  "localImage": "sha256:3f087dfd8d7cb6dd4d09e22df17cc442996018d09fd788ab69e259a51f195a5e",
+  "healthy": {
+    "summary": {
+      "run": "load-1798784629937",
+      "seed": "every tenth operation",
+      "cpu": "Intel(R) Core(TM) i7-10700 CPU @ 2.90GHz",
+      "cores": 16,
+      "bytes": 8286810112,
+      "seconds": 1.5521715000000003,
+      "throughput": 644.2587046598909,
+      "reads": 900,
+      "p50": 15.332200000000057,
+      "p95": 29.158000000000015,
+      "errors": 0,
+      "timeouts": 0,
+      "conflicts": 0,
+      "accepted": 100,
+      "replicas": {
+        "c0ad5dadaf37": 499,
+        "346acba6043b": 501
+      },
+      "events": []
+    },
+    "accepted": 100,
+    "exceptions": [],
+    "keys": [
+      {
+        "folio": "load-1798784629937-0",
+        "key": "op-0",
+        "ack": true,
+        "accepted": 1
+      },
+      {
+        "folio": "load-1798784629937-10",
+        "key": "op-10",
+        "ack": true,
+        "accepted": 1
+      },
+      {
+        "folio": "load-1798784629937-30",
+        "key": "op-30",
+        "ack": true,
+        "accepted": 1
+      },
+      {
+        "folio": "load-1798784629937-20",
+        "key": "op-20",
+        "ack": true,
+        "accepted": 1
+      },
+      {
+        "folio": "load-1798784629937-50",
+        "key": "op-50",
+        "ack": true,
+        "accepted": 1
+      },
+      {
+        "folio": "load-1798784629937-40",
+        "key": "op-40",
+        "ack": true,
+        "accepted": 1
+      },
+      {
+        "folio": "load-1798784629937-70",
+        "key": "op-70",
+        "ack": true,
+        "accepted": 1
+      },
+      {
+        "folio": "load-1798784629937-60",
+        "key": "op-60",
+        "ack": true,
+        "accepted": 1
+      },
+      {
+        "folio": "load-1798784629937-90",
+        "key": "op-90",
+        "ack": true,
+        "accepted": 1
+      },
+      {
+        "folio": "load-1798784629937-80",
+        "key": "op-80",
+        "ack": true,
+        "accepted": 1
+      },
+      {
+        "folio": "load-1798784629937-100",
+        "key": "op-100",
+        "ack": true,
+        "accepted": 1
+      },
+      {
+        "folio": "load-1798784629937-110",
+        "key": "op-110",
+        "ack": true,
+        "accepted": 1
+      },
+      {
+        "folio": "load-1798784629937-120",
+        "key": "op-120",
+        "ack": true,
+        "accepted": 1
+      },
+      {
+        "folio": "load-1798784629937-130",
+        "key": "op-130",
+        "ack": true,
+        "accepted": 1
+      },
+      {
+        "folio": "load-1798784629937-150",
+        "key": "op-150",
+        "ack": true,
+        "accepted": 1
+      },
+      {
+        "folio": "load-1798784629937-140",
+        "key": "op-140",
+        "ack": true,
+        "accepted": 1
+      },
+      {
+        "folio": "load-1798784629937-170",
+        "key": "op-170",
+        "ack": true,
+        "accepted": 1
+      },
+      {
+        "folio": "load-1798784629937-160",
+        "key": "op-160",
+        "ack": true,
+        "accepted": 1
+      },
+      {
+        "folio": "load-1798784629937-190",
+        "key": "op-190",
+        "ack": true,
+        "accepted": 1
+      },
+      {
+        "folio": "load-1798784629937-180",
+        "key": "op-180",
+        "ack": true,
+        "accepted": 1
+      },
+      {
+        "folio": "load-1798784629937-210",
+        "key": "op-210",
+        "ack": true,
+        "accepted": 1
+      },
+      {
+        "folio": "load-1798784629937-200",
+        "key": "op-200",
+        "ack": true,
+        "accepted": 1
+      },
+      {
+        "folio": "load-1798784629937-230",
+        "key": "op-230",
+        "ack": true,
+        "accepted": 1
+      },
+      {
+        "folio": "load-1798784629937-220",
+        "key": "op-220",
+        "ack": true,
+        "accepted": 1
+      },
+      {
+        "folio": "load-1798784629937-250",
+        "key": "op-250",
+        "ack": true,
+        "accepted": 1
+      },
+      {
+        "folio": "load-1798784629937-240",
+        "key": "op-240",
+        "ack": true,
+        "accepted": 1
+      },
+      {
+        "folio": "load-1798784629937-270",
+        "key": "op-270",
+        "ack": true,
+        "accepted": 1
+      },
+      {
+        "folio": "load-1798784629937-260",
+        "key": "op-260",
+        "ack": true,
+        "accepted": 1
+      },
+      {
+        "folio": "load-1798784629937-290",
+        "key": "op-290",
+        "ack": true,
+        "accepted": 1
+      },
+      {
+        "folio": "load-1798784629937-280",
+        "key": "op-280",
+        "ack": true,
+        "accepted": 1
+      },
+      {
+        "folio": "load-1798784629937-310",
+        "key": "op-310",
+        "ack": true,
+        "accepted": 1
+      },
+      {
+        "folio": "load-1798784629937-300",
+        "key": "op-300",
+        "ack": true,
+        "accepted": 1
+      },
+      {
+        "folio": "load-1798784629937-330",
+        "key": "op-330",
+        "ack": true,
+        "accepted": 1
+      },
+      {
+        "folio": "load-1798784629937-320",
+        "key": "op-320",
+        "ack": true,
+        "accepted": 1
+      },
+      {
+        "folio": "load-1798784629937-350",
+        "key": "op-350",
+        "ack": true,
+        "accepted": 1
+      },
+      {
+        "folio": "load-1798784629937-340",
+        "key": "op-340",
+        "ack": true,
+        "accepted": 1
+      },
+      {
+        "folio": "load-1798784629937-370",
+        "key": "op-370",
+        "ack": true,
+        "accepted": 1
+      },
+      {
+        "folio": "load-1798784629937-360",
+        "key": "op-360",
+        "ack": true,
+        "accepted": 1
+      },
+      {
+        "folio": "load-1798784629937-390",
+        "key": "op-390",
+        "ack": true,
+        "accepted": 1
+      },
+      {
+        "folio": "load-1798784629937-380",
+        "key": "op-380",
+        "ack": true,
+        "accepted": 1
+      },
+      {
+        "folio": "load-1798784629937-400",
+        "key": "op-400",
+        "ack": true,
+        "accepted": 1
+      },
+      {
+        "folio": "load-1798784629937-410",
+        "key": "op-410",
+        "ack": true,
+        "accepted": 1
+      },
+      {
+        "folio": "load-1798784629937-430",
+        "key": "op-430",
+        "ack": true,
+        "accepted": 1
+      },
+      {
+        "folio": "load-1798784629937-420",
+        "key": "op-420",
+        "ack": true,
+        "accepted": 1
+      },
+      {
+        "folio": "load-1798784629937-450",
+        "key": "op-450",
+        "ack": true,
+        "accepted": 1
+      },
+      {
+        "folio": "load-1798784629937-440",
+        "key": "op-440",
+        "ack": true,
+        "accepted": 1
+      },
+      {
+        "folio": "load-1798784629937-460",
+        "key": "op-460",
+        "ack": true,
+        "accepted": 1
+      },
+      {
+        "folio": "load-1798784629937-470",
+        "key": "op-470",
+        "ack": true,
+        "accepted": 1
+      },
+      {
+        "folio": "load-1798784629937-490",
+        "key": "op-490",
+        "ack": true,
+        "accepted": 1
+      },
+      {
+        "folio": "load-1798784629937-480",
+        "key": "op-480",
+        "ack": true,
+        "accepted": 1
+      },
+      {
+        "folio": "load-1798784629937-510",
+        "key": "op-510",
+        "ack": true,
+        "accepted": 1
+      },
+      {
+        "folio": "load-1798784629937-500",
+        "key": "op-500",
+        "ack": true,
+        "accepted": 1
+      },
+      {
+        "folio": "load-1798784629937-530",
+        "key": "op-530",
+        "ack": true,
+        "accepted": 1
+      },
+      {
+        "folio": "load-1798784629937-520",
+        "key": "op-520",
+        "ack": true,
+        "accepted": 1
+      },
+      {
+        "folio": "load-1798784629937-550",
+        "key": "op-550",
+        "ack": true,
+        "accepted": 1
+      },
+      {
+        "folio": "load-1798784629937-540",
+        "key": "op-540",
+        "ack": true,
+        "accepted": 1
+      },
+      {
+        "folio": "load-1798784629937-570",
+        "key": "op-570",
+        "ack": true,
+        "accepted": 1
+      },
+      {
+        "folio": "load-1798784629937-560",
+        "key": "op-560",
+        "ack": true,
+        "accepted": 1
+      },
+      {
+        "folio": "load-1798784629937-590",
+        "key": "op-590",
+        "ack": true,
+        "accepted": 1
+      },
+      {
+        "folio": "load-1798784629937-580",
+        "key": "op-580",
+        "ack": true,
+        "accepted": 1
+      },
+      {
+        "folio": "load-1798784629937-600",
+        "key": "op-600",
+        "ack": true,
+        "accepted": 1
+      },
+      {
+        "folio": "load-1798784629937-610",
+        "key": "op-610",
+        "ack": true,
+        "accepted": 1
+      },
+      {
+        "folio": "load-1798784629937-630",
+        "key": "op-630",
+        "ack": true,
+        "accepted": 1
+      },
+      {
+        "folio": "load-1798784629937-620",
+        "key": "op-620",
+        "ack": true,
+        "accepted": 1
+      },
+      {
+        "folio": "load-1798784629937-650",
+        "key": "op-650",
+        "ack": true,
+        "accepted": 1
+      },
+      {
+        "folio": "load-1798784629937-640",
+        "key": "op-640",
+        "ack": true,
+        "accepted": 1
+      },
+      {
+        "folio": "load-1798784629937-670",
+        "key": "op-670",
+        "ack": true,
+        "accepted": 1
+      },
+      {
+        "folio": "load-1798784629937-660",
+        "key": "op-660",
+        "ack": true,
+        "accepted": 1
+      },
+      {
+        "folio": "load-1798784629937-690",
+        "key": "op-690",
+        "ack": true,
+        "accepted": 1
+      },
+      {
+        "folio": "load-1798784629937-680",
+        "key": "op-680",
+        "ack": true,
+        "accepted": 1
+      },
+      {
+        "folio": "load-1798784629937-700",
+        "key": "op-700",
+        "ack": true,
+        "accepted": 1
+      },
+      {
+        "folio": "load-1798784629937-710",
+        "key": "op-710",
+        "ack": true,
+        "accepted": 1
+      },
+      {
+        "folio": "load-1798784629937-730",
+        "key": "op-730",
+        "ack": true,
+        "accepted": 1
+      },
+      {
+        "folio": "load-1798784629937-720",
+        "key": "op-720",
+        "ack": true,
+        "accepted": 1
+      },
+      {
+        "folio": "load-1798784629937-750",
+        "key": "op-750",
+        "ack": true,
+        "accepted": 1
+      },
+      {
+        "folio": "load-1798784629937-740",
+        "key": "op-740",
+        "ack": true,
+        "accepted": 1
+      },
+      {
+        "folio": "load-1798784629937-770",
+        "key": "op-770",
+        "ack": true,
+        "accepted": 1
+      },
+      {
+        "folio": "load-1798784629937-760",
+        "key": "op-760",
+        "ack": true,
+        "accepted": 1
+      },
+      {
+        "folio": "load-1798784629937-790",
+        "key": "op-790",
+        "ack": true,
+        "accepted": 1
+      },
+      {
+        "folio": "load-1798784629937-780",
+        "key": "op-780",
+        "ack": true,
+        "accepted": 1
+      },
+      {
+        "folio": "load-1798784629937-810",
+        "key": "op-810",
+        "ack": true,
+        "accepted": 1
+      },
+      {
+        "folio": "load-1798784629937-800",
+        "key": "op-800",
+        "ack": true,
+        "accepted": 1
+      },
+      {
+        "folio": "load-1798784629937-830",
+        "key": "op-830",
+        "ack": true,
+        "accepted": 1
+      },
+      {
+        "folio": "load-1798784629937-820",
+        "key": "op-820",
+        "ack": true,
+        "accepted": 1
+      },
+      {
+        "folio": "load-1798784629937-850",
+        "key": "op-850",
+        "ack": true,
+        "accepted": 1
+      },
+      {
+        "folio": "load-1798784629937-840",
+        "key": "op-840",
+        "ack": true,
+        "accepted": 1
+      },
+      {
+        "folio": "load-1798784629937-860",
+        "key": "op-860",
+        "ack": true,
+        "accepted": 1
+      },
+      {
+        "folio": "load-1798784629937-870",
+        "key": "op-870",
+        "ack": true,
+        "accepted": 1
+      },
+      {
+        "folio": "load-1798784629937-890",
+        "key": "op-890",
+        "ack": true,
+        "accepted": 1
+      },
+      {
+        "folio": "load-1798784629937-880",
+        "key": "op-880",
+        "ack": true,
+        "accepted": 1
+      },
+      {
+        "folio": "load-1798784629937-910",
+        "key": "op-910",
+        "ack": true,
+        "accepted": 1
+      },
+      {
+        "folio": "load-1798784629937-900",
+        "key": "op-900",
+        "ack": true,
+        "accepted": 1
+      },
+      {
+        "folio": "load-1798784629937-930",
+        "key": "op-930",
+        "ack": true,
+        "accepted": 1
+      },
+      {
+        "folio": "load-1798784629937-920",
+        "key": "op-920",
+        "ack": true,
+        "accepted": 1
+      },
+      {
+        "folio": "load-1798784629937-950",
+        "key": "op-950",
+        "ack": true,
+        "accepted": 1
+      },
+      {
+        "folio": "load-1798784629937-940",
+        "key": "op-940",
+        "ack": true,
+        "accepted": 1
+      },
+      {
+        "folio": "load-1798784629937-970",
+        "key": "op-970",
+        "ack": true,
+        "accepted": 1
+      },
+      {
+        "folio": "load-1798784629937-960",
+        "key": "op-960",
+        "ack": true,
+        "accepted": 1
+      },
+      {
+        "folio": "load-1798784629937-990",
+        "key": "op-990",
+        "ack": true,
+        "accepted": 1
+      },
+      {
+        "folio": "load-1798784629937-980",
+        "key": "op-980",
+        "ack": true,
+        "accepted": 1
+      }
+    ]
+  },
+  "interrupted": {
+    "summary": {
+      "run": "load-1798784640917",
+      "seed": "every tenth operation",
+      "cpu": "Intel(R) Core(TM) i7-10700 CPU @ 2.90GHz",
+      "cores": 16,
+      "bytes": 8286810112,
+      "seconds": 71.65323260000001,
+      "throughput": 13.956104473086953,
+      "reads": 873,
+      "p50": 22.35570000000007,
+      "p95": 43.99349999999686,
+      "errors": 30,
+      "timeouts": 10,
+      "conflicts": 0,
+      "accepted": 97,
+      "replicas": {
+        "346acba6043b": 746,
+        "c0ad5dadaf37": 100,
+        "undefined": 30,
+        "fc723dcbd320": 124
+      },
+      "events": [
+        {
+          "name": "stopping west",
+          "at": "2027-01-01T06:24:01.563Z"
+        },
+        {
+          "name": "west stopped",
+          "at": "2027-01-01T06:24:12.303Z"
+        },
+        {
+          "name": "west restored",
+          "at": "2027-01-01T06:25:12.340Z"
+        }
+      ]
+    },
+    "accepted": 97,
+    "exceptions": [
+      {
+        "folio": "load-1798784640917-200",
+        "key": "op-200",
+        "ack": false,
+        "accepted": 0
+      },
+      {
+        "folio": "load-1798784640917-730",
+        "key": "op-730",
+        "ack": false,
+        "accepted": 0
+      },
+      {
+        "folio": "load-1798784640917-720",
+        "key": "op-720",
+        "ack": false,
+        "accepted": 0
+      }
+    ],
+    "keys": [
+      {
+        "folio": "load-1798784640917-0",
+        "key": "op-0",
+        "ack": true,
+        "accepted": 1
+      },
+      {
+        "folio": "load-1798784640917-10",
+        "key": "op-10",
+        "ack": true,
+        "accepted": 1
+      },
+      {
+        "folio": "load-1798784640917-30",
+        "key": "op-30",
+        "ack": true,
+        "accepted": 1
+      },
+      {
+        "folio": "load-1798784640917-20",
+        "key": "op-20",
+        "ack": true,
+        "accepted": 1
+      },
+      {
+        "folio": "load-1798784640917-40",
+        "key": "op-40",
+        "ack": true,
+        "accepted": 1
+      },
+      {
+        "folio": "load-1798784640917-50",
+        "key": "op-50",
+        "ack": true,
+        "accepted": 1
+      },
+      {
+        "folio": "load-1798784640917-70",
+        "key": "op-70",
+        "ack": true,
+        "accepted": 1
+      },
+      {
+        "folio": "load-1798784640917-60",
+        "key": "op-60",
+        "ack": true,
+        "accepted": 1
+      },
+      {
+        "folio": "load-1798784640917-80",
+        "key": "op-80",
+        "ack": true,
+        "accepted": 1
+      },
+      {
+        "folio": "load-1798784640917-90",
+        "key": "op-90",
+        "ack": true,
+        "accepted": 1
+      },
+      {
+        "folio": "load-1798784640917-110",
+        "key": "op-110",
+        "ack": true,
+        "accepted": 1
+      },
+      {
+        "folio": "load-1798784640917-100",
+        "key": "op-100",
+        "ack": true,
+        "accepted": 1
+      },
+      {
+        "folio": "load-1798784640917-120",
+        "key": "op-120",
+        "ack": true,
+        "accepted": 1
+      },
+      {
+        "folio": "load-1798784640917-130",
+        "key": "op-130",
+        "ack": true,
+        "accepted": 1
+      },
+      {
+        "folio": "load-1798784640917-150",
+        "key": "op-150",
+        "ack": true,
+        "accepted": 1
+      },
+      {
+        "folio": "load-1798784640917-140",
+        "key": "op-140",
+        "ack": true,
+        "accepted": 1
+      },
+      {
+        "folio": "load-1798784640917-170",
+        "key": "op-170",
+        "ack": true,
+        "accepted": 1
+      },
+      {
+        "folio": "load-1798784640917-160",
+        "key": "op-160",
+        "ack": true,
+        "accepted": 1
+      },
+      {
+        "folio": "load-1798784640917-190",
+        "key": "op-190",
+        "ack": true,
+        "accepted": 1
+      },
+      {
+        "folio": "load-1798784640917-180",
+        "key": "op-180",
+        "ack": true,
+        "accepted": 1
+      },
+      {
+        "folio": "load-1798784640917-210",
+        "key": "op-210",
+        "ack": true,
+        "accepted": 1
+      },
+      {
+        "folio": "load-1798784640917-200",
+        "key": "op-200",
+        "ack": false,
+        "accepted": 0
+      },
+      {
+        "folio": "load-1798784640917-220",
+        "key": "op-220",
+        "ack": true,
+        "accepted": 1
+      },
+      {
+        "folio": "load-1798784640917-230",
+        "key": "op-230",
+        "ack": true,
+        "accepted": 1
+      },
+      {
+        "folio": "load-1798784640917-250",
+        "key": "op-250",
+        "ack": true,
+        "accepted": 1
+      },
+      {
+        "folio": "load-1798784640917-240",
+        "key": "op-240",
+        "ack": true,
+        "accepted": 1
+      },
+      {
+        "folio": "load-1798784640917-260",
+        "key": "op-260",
+        "ack": true,
+        "accepted": 1
+      },
+      {
+        "folio": "load-1798784640917-270",
+        "key": "op-270",
+        "ack": true,
+        "accepted": 1
+      },
+      {
+        "folio": "load-1798784640917-290",
+        "key": "op-290",
+        "ack": true,
+        "accepted": 1
+      },
+      {
+        "folio": "load-1798784640917-280",
+        "key": "op-280",
+        "ack": true,
+        "accepted": 1
+      },
+      {
+        "folio": "load-1798784640917-310",
+        "key": "op-310",
+        "ack": true,
+        "accepted": 1
+      },
+      {
+        "folio": "load-1798784640917-300",
+        "key": "op-300",
+        "ack": true,
+        "accepted": 1
+      },
+      {
+        "folio": "load-1798784640917-320",
+        "key": "op-320",
+        "ack": true,
+        "accepted": 1
+      },
+      {
+        "folio": "load-1798784640917-330",
+        "key": "op-330",
+        "ack": true,
+        "accepted": 1
+      },
+      {
+        "folio": "load-1798784640917-350",
+        "key": "op-350",
+        "ack": true,
+        "accepted": 1
+      },
+      {
+        "folio": "load-1798784640917-340",
+        "key": "op-340",
+        "ack": true,
+        "accepted": 1
+      },
+      {
+        "folio": "load-1798784640917-360",
+        "key": "op-360",
+        "ack": true,
+        "accepted": 1
+      },
+      {
+        "folio": "load-1798784640917-370",
+        "key": "op-370",
+        "ack": true,
+        "accepted": 1
+      },
+      {
+        "folio": "load-1798784640917-390",
+        "key": "op-390",
+        "ack": true,
+        "accepted": 1
+      },
+      {
+        "folio": "load-1798784640917-380",
+        "key": "op-380",
+        "ack": true,
+        "accepted": 1
+      },
+      {
+        "folio": "load-1798784640917-410",
+        "key": "op-410",
+        "ack": true,
+        "accepted": 1
+      },
+      {
+        "folio": "load-1798784640917-400",
+        "key": "op-400",
+        "ack": true,
+        "accepted": 1
+      },
+      {
+        "folio": "load-1798784640917-420",
+        "key": "op-420",
+        "ack": true,
+        "accepted": 1
+      },
+      {
+        "folio": "load-1798784640917-430",
+        "key": "op-430",
+        "ack": true,
+        "accepted": 1
+      },
+      {
+        "folio": "load-1798784640917-450",
+        "key": "op-450",
+        "ack": true,
+        "accepted": 1
+      },
+      {
+        "folio": "load-1798784640917-440",
+        "key": "op-440",
+        "ack": true,
+        "accepted": 1
+      },
+      {
+        "folio": "load-1798784640917-460",
+        "key": "op-460",
+        "ack": true,
+        "accepted": 1
+      },
+      {
+        "folio": "load-1798784640917-470",
+        "key": "op-470",
+        "ack": true,
+        "accepted": 1
+      },
+      {
+        "folio": "load-1798784640917-490",
+        "key": "op-490",
+        "ack": true,
+        "accepted": 1
+      },
+      {
+        "folio": "load-1798784640917-480",
+        "key": "op-480",
+        "ack": true,
+        "accepted": 1
+      },
+      {
+        "folio": "load-1798784640917-500",
+        "key": "op-500",
+        "ack": true,
+        "accepted": 1
+      },
+      {
+        "folio": "load-1798784640917-510",
+        "key": "op-510",
+        "ack": true,
+        "accepted": 1
+      },
+      {
+        "folio": "load-1798784640917-520",
+        "key": "op-520",
+        "ack": true,
+        "accepted": 1
+      },
+      {
+        "folio": "load-1798784640917-530",
+        "key": "op-530",
+        "ack": true,
+        "accepted": 1
+      },
+      {
+        "folio": "load-1798784640917-540",
+        "key": "op-540",
+        "ack": true,
+        "accepted": 1
+      },
+      {
+        "folio": "load-1798784640917-550",
+        "key": "op-550",
+        "ack": true,
+        "accepted": 1
+      },
+      {
+        "folio": "load-1798784640917-570",
+        "key": "op-570",
+        "ack": true,
+        "accepted": 1
+      },
+      {
+        "folio": "load-1798784640917-560",
+        "key": "op-560",
+        "ack": true,
+        "accepted": 1
+      },
+      {
+        "folio": "load-1798784640917-580",
+        "key": "op-580",
+        "ack": true,
+        "accepted": 1
+      },
+      {
+        "folio": "load-1798784640917-590",
+        "key": "op-590",
+        "ack": true,
+        "accepted": 1
+      },
+      {
+        "folio": "load-1798784640917-610",
+        "key": "op-610",
+        "ack": true,
+        "accepted": 1
+      },
+      {
+        "folio": "load-1798784640917-600",
+        "key": "op-600",
+        "ack": true,
+        "accepted": 1
+      },
+      {
+        "folio": "load-1798784640917-630",
+        "key": "op-630",
+        "ack": true,
+        "accepted": 1
+      },
+      {
+        "folio": "load-1798784640917-620",
+        "key": "op-620",
+        "ack": true,
+        "accepted": 1
+      },
+      {
+        "folio": "load-1798784640917-650",
+        "key": "op-650",
+        "ack": true,
+        "accepted": 1
+      },
+      {
+        "folio": "load-1798784640917-640",
+        "key": "op-640",
+        "ack": true,
+        "accepted": 1
+      },
+      {
+        "folio": "load-1798784640917-660",
+        "key": "op-660",
+        "ack": true,
+        "accepted": 1
+      },
+      {
+        "folio": "load-1798784640917-670",
+        "key": "op-670",
+        "ack": true,
+        "accepted": 1
+      },
+      {
+        "folio": "load-1798784640917-690",
+        "key": "op-690",
+        "ack": true,
+        "accepted": 1
+      },
+      {
+        "folio": "load-1798784640917-680",
+        "key": "op-680",
+        "ack": true,
+        "accepted": 1
+      },
+      {
+        "folio": "load-1798784640917-710",
+        "key": "op-710",
+        "ack": true,
+        "accepted": 1
+      },
+      {
+        "folio": "load-1798784640917-700",
+        "key": "op-700",
+        "ack": true,
+        "accepted": 1
+      },
+      {
+        "folio": "load-1798784640917-730",
+        "key": "op-730",
+        "ack": false,
+        "accepted": 0
+      },
+      {
+        "folio": "load-1798784640917-720",
+        "key": "op-720",
+        "ack": false,
+        "accepted": 0
+      },
+      {
+        "folio": "load-1798784640917-740",
+        "key": "op-740",
+        "ack": true,
+        "accepted": 1
+      },
+      {
+        "folio": "load-1798784640917-750",
+        "key": "op-750",
+        "ack": true,
+        "accepted": 1
+      },
+      {
+        "folio": "load-1798784640917-770",
+        "key": "op-770",
+        "ack": true,
+        "accepted": 1
+      },
+      {
+        "folio": "load-1798784640917-760",
+        "key": "op-760",
+        "ack": true,
+        "accepted": 1
+      },
+      {
+        "folio": "load-1798784640917-780",
+        "key": "op-780",
+        "ack": true,
+        "accepted": 1
+      },
+      {
+        "folio": "load-1798784640917-790",
+        "key": "op-790",
+        "ack": true,
+        "accepted": 1
+      },
+      {
+        "folio": "load-1798784640917-810",
+        "key": "op-810",
+        "ack": true,
+        "accepted": 1
+      },
+      {
+        "folio": "load-1798784640917-800",
+        "key": "op-800",
+        "ack": true,
+        "accepted": 1
+      },
+      {
+        "folio": "load-1798784640917-830",
+        "key": "op-830",
+        "ack": true,
+        "accepted": 1
+      },
+      {
+        "folio": "load-1798784640917-820",
+        "key": "op-820",
+        "ack": true,
+        "accepted": 1
+      },
+      {
+        "folio": "load-1798784640917-850",
+        "key": "op-850",
+        "ack": true,
+        "accepted": 1
+      },
+      {
+        "folio": "load-1798784640917-840",
+        "key": "op-840",
+        "ack": true,
+        "accepted": 1
+      },
+      {
+        "folio": "load-1798784640917-860",
+        "key": "op-860",
+        "ack": true,
+        "accepted": 1
+      },
+      {
+        "folio": "load-1798784640917-870",
+        "key": "op-870",
+        "ack": true,
+        "accepted": 1
+      },
+      {
+        "folio": "load-1798784640917-880",
+        "key": "op-880",
+        "ack": true,
+        "accepted": 1
+      },
+      {
+        "folio": "load-1798784640917-890",
+        "key": "op-890",
+        "ack": true,
+        "accepted": 1
+      },
+      {
+        "folio": "load-1798784640917-900",
+        "key": "op-900",
+        "ack": true,
+        "accepted": 1
+      },
+      {
+        "folio": "load-1798784640917-910",
+        "key": "op-910",
+        "ack": true,
+        "accepted": 1
+      },
+      {
+        "folio": "load-1798784640917-920",
+        "key": "op-920",
+        "ack": true,
+        "accepted": 1
+      },
+      {
+        "folio": "load-1798784640917-930",
+        "key": "op-930",
+        "ack": true,
+        "accepted": 1
+      },
+      {
+        "folio": "load-1798784640917-950",
+        "key": "op-950",
+        "ack": true,
+        "accepted": 1
+      },
+      {
+        "folio": "load-1798784640917-940",
+        "key": "op-940",
+        "ack": true,
+        "accepted": 1
+      },
+      {
+        "folio": "load-1798784640917-960",
+        "key": "op-960",
+        "ack": true,
+        "accepted": 1
+      },
+      {
+        "folio": "load-1798784640917-970",
+        "key": "op-970",
+        "ack": true,
+        "accepted": 1
+      },
+      {
+        "folio": "load-1798784640917-990",
+        "key": "op-990",
+        "ack": true,
+        "accepted": 1
+      },
+      {
+        "folio": "load-1798784640917-980",
+        "key": "op-980",
+        "ack": true,
+        "accepted": 1
+      }
+    ]
+  },
+  "backupBytes": 20378,
+  "version": 7,
+  "finding": "Affirmed",
+  "before": {
+    "phase": "Published",
+    "version": 7,
+    "finding": "Affirmed",
+    "node": "c74d1cf80d40"
+  },
+  "failedImage": "sha256:19b47af840f06478ef9bd371ee8a39b3d9034f82d5d3e7342733edea41523caf",
+  "failureExit": 42,
+  "after": {
+    "phase": "Published",
+    "version": 7,
+    "finding": "Affirmed",
+    "node": "4cede1a8508e"
+  }
+}

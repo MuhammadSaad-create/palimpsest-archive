@@ -1,0 +1,1 @@
+{"status":"success","data":{"alerts":[{"labels":{"alertname":"SingleReplica","severity":"warning"},"annotations":{"summary":"Fewer than two API targets are reachable"},"state":"pending","activeAt":"2027-01-01T06:24:19.458122369Z","value":"1e+00"}]}}

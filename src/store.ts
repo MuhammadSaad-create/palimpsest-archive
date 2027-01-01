@@ -1,3 +1,5 @@
+import { frozen } from "./evidence";
+import { isDeepStrictEqual } from "node:util";
 import {
   DataSource,
   Entity,
@@ -72,31 +74,39 @@ export class Ledger {
       .find({ where: { folio: id }, order: { version: "ASC" } });
   }
   async read(id: string, cut?: number) {
-    const k = "folio:" + id;
+    const live =
+      (await db.getRepository(Folio).findOneBy({ id }))?.state ?? opening();
+    const v = cut ?? live.version;
+    if (!Number.isSafeInteger(v) || v < 0 || v > live.version)
+      throw new BadRequestException("Unknown version");
+    const k = "pal:v2:" + id + ":" + v + ":" + live.version;
     const cached = cache?.isReady ? await cache.get(k).catch(() => null) : null;
     if (cached) {
       hits.inc({ result: "hit" });
       return JSON.parse(cached);
     }
-    hits.inc({ result: "miss" });
-    let state =
-      (await db.getRepository(Folio).findOneBy({ id }))?.state ?? opening();
-    if (cut !== undefined) {
-      if (!Number.isInteger(cut) || cut < 0 || cut > state.version)
-        throw new BadRequestException("Unknown version");
-      state =
-        (await this.events(id)).filter((e) => e.version <= cut).at(-1)
-          ?.snapshot ?? opening();
-    }
-    const data = view(state);
+    hits.inc({ result: cache && !cache.isReady ? "offline" : "miss" });
+    const state =
+      v === live.version
+        ? live
+        : v
+          ? (
+              await db
+                .getRepository(Decision)
+                .findOneByOrFail({ folio: id, version: v })
+            ).snapshot
+          : frozen(live.archive, opening);
+    const data = frozen(state.archive, () => ({ ...view(state), id }));
     if (cache?.isReady)
       await cache.set(k, JSON.stringify(data), { EX: 20 }).catch(() => null);
     return data;
   }
   async apply(id: string, c: Command, actor: string) {
+    let inserted = false;
     const run = () =>
       db.transaction(async (manager) => {
         const repo = manager.getRepository(Folio);
+        if (url) await manager.query("SET LOCAL lock_timeout = '4s'");
         if (url)
           await manager.query("SELECT pg_advisory_xact_lock(hashtext($1))", [
             id,
@@ -109,11 +119,22 @@ export class Ledger {
         const journal = manager.getRepository(Decision);
         const prev = await journal.findOneBy({ folio: id, key: c.key });
         if (prev) {
-          if (prev.actor !== actor || prev.command.action !== c.action)
+          if (
+            prev.actor !== actor ||
+            !isDeepStrictEqual(
+              { ...prev.command },
+              JSON.parse(JSON.stringify(c)),
+            )
+          )
             throw new ConflictException("Key taken");
-          return view(folio.state);
+          return frozen(prev.snapshot.archive, () => ({
+            ...view(prev.snapshot),
+            id,
+          }));
         }
-        folio.state = decide(folio.state, c, actor);
+        const before = folio.state;
+        folio.state = frozen(before.archive, () => decide(before, c, actor));
+        inserted = true;
         await repo.save(folio);
         await journal.insert({
           folio: id,
@@ -124,7 +145,8 @@ export class Ledger {
           snapshot: folio.state,
           at: new Date().toISOString(),
         });
-        return view(folio.state);
+        const result = folio.state;
+        return frozen(result.archive, () => ({ ...view(result), id }));
       });
     const op = url ? run() : this.tail.then(run);
     if (!url)
@@ -133,8 +155,8 @@ export class Ledger {
         () => {},
       );
     const state = await op;
-    commits.inc({ action: c.action });
-    if (cache?.isReady) await cache.del("folio:" + id).catch(() => null);
+    if (inserted) commits.inc({ action: c.action });
+
     return state;
   }
 }

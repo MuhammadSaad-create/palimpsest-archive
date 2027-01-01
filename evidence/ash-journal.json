@@ -1,0 +1,2722 @@
+[
+  {
+    "seq": 100383,
+    "folio": "ash-1798784107",
+    "version": 1,
+    "actor": "curator",
+    "key": "c040af61-b846-469e-a13e-cde438751529",
+    "command": {
+      "key": "c040af61-b846-469e-a13e-cde438751529",
+      "version": 0,
+      "action": "open"
+    },
+    "snapshot": {
+      "archive": {
+        "collection": {
+          "name": "The Ash Copy",
+          "length": 6,
+          "budget": 3,
+          "allowance": 0,
+          "fragments": [
+            {
+              "id": "A",
+              "words": "At dawn,",
+              "slots": [
+                0
+              ],
+              "marks": "^a",
+              "ink": 12,
+              "fibres": 21,
+              "level": 2,
+              "turn": false
+            },
+            {
+              "id": "B",
+              "words": "At dusk,",
+              "slots": [
+                0
+              ],
+              "marks": "^b",
+              "ink": 71,
+              "fibres": 79,
+              "level": 17,
+              "turn": false
+            },
+            {
+              "id": "Q",
+              "words": "the queen",
+              "slots": [
+                1
+              ],
+              "marks": "?x",
+              "ink": 20,
+              "fibres": 28,
+              "level": 3,
+              "turn": false
+            },
+            {
+              "id": "W",
+              "words": "the warden",
+              "slots": [
+                1
+              ],
+              "marks": "?x",
+              "ink": 74,
+              "fibres": 56,
+              "level": 16,
+              "turn": false
+            },
+            {
+              "id": "D",
+              "words": "did",
+              "slots": [
+                2
+              ],
+              "marks": "x?",
+              "ink": 36,
+              "fibres": 18,
+              "level": 9,
+              "turn": false
+            },
+            {
+              "id": "E",
+              "words": "did",
+              "slots": [
+                2
+              ],
+              "marks": "x?",
+              "ink": 57,
+              "fibres": 41,
+              "level": 12,
+              "turn": false
+            },
+            {
+              "id": "N",
+              "words": "not",
+              "slots": [
+                3
+              ],
+              "marks": "?z",
+              "ink": 52,
+              "fibres": 63,
+              "level": 14,
+              "turn": false
+            },
+            {
+              "id": "I",
+              "words": "indeed",
+              "slots": [
+                3
+              ],
+              "marks": "?z",
+              "ink": 31,
+              "fibres": 27,
+              "level": 10,
+              "turn": false
+            },
+            {
+              "id": "O",
+              "words": "order",
+              "slots": [
+                4
+              ],
+              "marks": "z?",
+              "ink": 44,
+              "fibres": 37,
+              "level": 11,
+              "turn": false
+            },
+            {
+              "id": "P",
+              "words": "order",
+              "slots": [
+                4
+              ],
+              "marks": "z?",
+              "ink": 64,
+              "fibres": 71,
+              "level": 20,
+              "turn": false
+            },
+            {
+              "id": "G",
+              "words": "the gates opened.",
+              "slots": [
+                5
+              ],
+              "marks": "r$",
+              "ink": 63,
+              "fibres": 59,
+              "level": 16,
+              "turn": false
+            },
+            {
+              "id": "H",
+              "words": "the gates opened.",
+              "slots": [
+                5
+              ],
+              "marks": "s$",
+              "ink": 17,
+              "fibres": 26,
+              "level": 6,
+              "turn": false
+            }
+          ],
+          "cards": [
+            {
+              "box": "Salt",
+              "yes": true,
+              "kind": "upper",
+              "a": "Q",
+              "b": ""
+            },
+            {
+              "box": "Salt",
+              "yes": true,
+              "kind": "same",
+              "a": "G",
+              "b": "P"
+            },
+            {
+              "box": "Salt",
+              "yes": false,
+              "kind": "upper",
+              "a": "D",
+              "b": ""
+            }
+          ],
+          "tests": [
+            {
+              "id": "L1",
+              "cost": 1,
+              "patches": [
+                "N1"
+              ],
+              "kind": "upper",
+              "a": "I",
+              "b": ""
+            },
+            {
+              "id": "L2",
+              "cost": 1,
+              "patches": [
+                "H1"
+              ],
+              "kind": "same",
+              "a": "N",
+              "b": "H"
+            },
+            {
+              "id": "L3",
+              "cost": 1,
+              "patches": [
+                "Q1"
+              ],
+              "kind": "same",
+              "a": "Q",
+              "b": "G"
+            },
+            {
+              "id": "L4",
+              "cost": 1,
+              "patches": [
+                "D2"
+              ],
+              "kind": "turned",
+              "a": "D",
+              "b": ""
+            }
+          ]
+        },
+        "model": {
+          "version": "logit-2",
+          "source": "data/archive.json",
+          "batches": "1-75",
+          "features": [
+            "bias",
+            "ink/100",
+            "fibres/100",
+            "gap/25"
+          ],
+          "epochs": 160,
+          "rate": 0.025,
+          "order": "file",
+          "w": [
+            -2.9197791554189574,
+            4.004478146755361,
+            3.3840057906993364,
+            -2.2948554640453165
+          ],
+          "developmentBrier": 0.18463799526430325,
+          "trainingRows": 1350
+        }
+      },
+      "phase": "Study",
+      "version": 1,
+      "pending": "",
+      "budget": 3,
+      "readings": []
+    },
+    "at": "2027-01-01T06:15:08.539Z"
+  },
+  {
+    "seq": 100384,
+    "folio": "ash-1798784107",
+    "version": 2,
+    "actor": "curator",
+    "key": "8e43675b-160f-4b67-b6fd-02aae79dcae4",
+    "command": {
+      "key": "8e43675b-160f-4b67-b6fd-02aae79dcae4",
+      "version": 1,
+      "action": "authorise",
+      "test": "L1"
+    },
+    "snapshot": {
+      "archive": {
+        "collection": {
+          "name": "The Ash Copy",
+          "length": 6,
+          "budget": 3,
+          "allowance": 0,
+          "fragments": [
+            {
+              "id": "A",
+              "words": "At dawn,",
+              "slots": [
+                0
+              ],
+              "marks": "^a",
+              "ink": 12,
+              "fibres": 21,
+              "level": 2,
+              "turn": false
+            },
+            {
+              "id": "B",
+              "words": "At dusk,",
+              "slots": [
+                0
+              ],
+              "marks": "^b",
+              "ink": 71,
+              "fibres": 79,
+              "level": 17,
+              "turn": false
+            },
+            {
+              "id": "Q",
+              "words": "the queen",
+              "slots": [
+                1
+              ],
+              "marks": "?x",
+              "ink": 20,
+              "fibres": 28,
+              "level": 3,
+              "turn": false
+            },
+            {
+              "id": "W",
+              "words": "the warden",
+              "slots": [
+                1
+              ],
+              "marks": "?x",
+              "ink": 74,
+              "fibres": 56,
+              "level": 16,
+              "turn": false
+            },
+            {
+              "id": "D",
+              "words": "did",
+              "slots": [
+                2
+              ],
+              "marks": "x?",
+              "ink": 36,
+              "fibres": 18,
+              "level": 9,
+              "turn": false
+            },
+            {
+              "id": "E",
+              "words": "did",
+              "slots": [
+                2
+              ],
+              "marks": "x?",
+              "ink": 57,
+              "fibres": 41,
+              "level": 12,
+              "turn": false
+            },
+            {
+              "id": "N",
+              "words": "not",
+              "slots": [
+                3
+              ],
+              "marks": "?z",
+              "ink": 52,
+              "fibres": 63,
+              "level": 14,
+              "turn": false
+            },
+            {
+              "id": "I",
+              "words": "indeed",
+              "slots": [
+                3
+              ],
+              "marks": "?z",
+              "ink": 31,
+              "fibres": 27,
+              "level": 10,
+              "turn": false
+            },
+            {
+              "id": "O",
+              "words": "order",
+              "slots": [
+                4
+              ],
+              "marks": "z?",
+              "ink": 44,
+              "fibres": 37,
+              "level": 11,
+              "turn": false
+            },
+            {
+              "id": "P",
+              "words": "order",
+              "slots": [
+                4
+              ],
+              "marks": "z?",
+              "ink": 64,
+              "fibres": 71,
+              "level": 20,
+              "turn": false
+            },
+            {
+              "id": "G",
+              "words": "the gates opened.",
+              "slots": [
+                5
+              ],
+              "marks": "r$",
+              "ink": 63,
+              "fibres": 59,
+              "level": 16,
+              "turn": false
+            },
+            {
+              "id": "H",
+              "words": "the gates opened.",
+              "slots": [
+                5
+              ],
+              "marks": "s$",
+              "ink": 17,
+              "fibres": 26,
+              "level": 6,
+              "turn": false
+            }
+          ],
+          "cards": [
+            {
+              "box": "Salt",
+              "yes": true,
+              "kind": "upper",
+              "a": "Q",
+              "b": ""
+            },
+            {
+              "box": "Salt",
+              "yes": true,
+              "kind": "same",
+              "a": "G",
+              "b": "P"
+            },
+            {
+              "box": "Salt",
+              "yes": false,
+              "kind": "upper",
+              "a": "D",
+              "b": ""
+            }
+          ],
+          "tests": [
+            {
+              "id": "L1",
+              "cost": 1,
+              "patches": [
+                "N1"
+              ],
+              "kind": "upper",
+              "a": "I",
+              "b": ""
+            },
+            {
+              "id": "L2",
+              "cost": 1,
+              "patches": [
+                "H1"
+              ],
+              "kind": "same",
+              "a": "N",
+              "b": "H"
+            },
+            {
+              "id": "L3",
+              "cost": 1,
+              "patches": [
+                "Q1"
+              ],
+              "kind": "same",
+              "a": "Q",
+              "b": "G"
+            },
+            {
+              "id": "L4",
+              "cost": 1,
+              "patches": [
+                "D2"
+              ],
+              "kind": "turned",
+              "a": "D",
+              "b": ""
+            }
+          ]
+        },
+        "model": {
+          "version": "logit-2",
+          "source": "data/archive.json",
+          "batches": "1-75",
+          "features": [
+            "bias",
+            "ink/100",
+            "fibres/100",
+            "gap/25"
+          ],
+          "epochs": 160,
+          "rate": 0.025,
+          "order": "file",
+          "w": [
+            -2.9197791554189574,
+            4.004478146755361,
+            3.3840057906993364,
+            -2.2948554640453165
+          ],
+          "developmentBrier": 0.18463799526430325,
+          "trainingRows": 1350
+        }
+      },
+      "phase": "Pending",
+      "version": 2,
+      "pending": "L1",
+      "budget": 2,
+      "readings": []
+    },
+    "at": "2027-01-01T06:15:08.656Z"
+  },
+  {
+    "seq": 100385,
+    "folio": "ash-1798784107",
+    "version": 3,
+    "actor": "examiner",
+    "key": "70e59f50-2c78-419c-8cb0-b177e4522797",
+    "command": {
+      "key": "70e59f50-2c78-419c-8cb0-b177e4522797",
+      "version": 2,
+      "action": "record",
+      "test": "L1",
+      "answer": "yes"
+    },
+    "snapshot": {
+      "archive": {
+        "collection": {
+          "name": "The Ash Copy",
+          "length": 6,
+          "budget": 3,
+          "allowance": 0,
+          "fragments": [
+            {
+              "id": "A",
+              "words": "At dawn,",
+              "slots": [
+                0
+              ],
+              "marks": "^a",
+              "ink": 12,
+              "fibres": 21,
+              "level": 2,
+              "turn": false
+            },
+            {
+              "id": "B",
+              "words": "At dusk,",
+              "slots": [
+                0
+              ],
+              "marks": "^b",
+              "ink": 71,
+              "fibres": 79,
+              "level": 17,
+              "turn": false
+            },
+            {
+              "id": "Q",
+              "words": "the queen",
+              "slots": [
+                1
+              ],
+              "marks": "?x",
+              "ink": 20,
+              "fibres": 28,
+              "level": 3,
+              "turn": false
+            },
+            {
+              "id": "W",
+              "words": "the warden",
+              "slots": [
+                1
+              ],
+              "marks": "?x",
+              "ink": 74,
+              "fibres": 56,
+              "level": 16,
+              "turn": false
+            },
+            {
+              "id": "D",
+              "words": "did",
+              "slots": [
+                2
+              ],
+              "marks": "x?",
+              "ink": 36,
+              "fibres": 18,
+              "level": 9,
+              "turn": false
+            },
+            {
+              "id": "E",
+              "words": "did",
+              "slots": [
+                2
+              ],
+              "marks": "x?",
+              "ink": 57,
+              "fibres": 41,
+              "level": 12,
+              "turn": false
+            },
+            {
+              "id": "N",
+              "words": "not",
+              "slots": [
+                3
+              ],
+              "marks": "?z",
+              "ink": 52,
+              "fibres": 63,
+              "level": 14,
+              "turn": false
+            },
+            {
+              "id": "I",
+              "words": "indeed",
+              "slots": [
+                3
+              ],
+              "marks": "?z",
+              "ink": 31,
+              "fibres": 27,
+              "level": 10,
+              "turn": false
+            },
+            {
+              "id": "O",
+              "words": "order",
+              "slots": [
+                4
+              ],
+              "marks": "z?",
+              "ink": 44,
+              "fibres": 37,
+              "level": 11,
+              "turn": false
+            },
+            {
+              "id": "P",
+              "words": "order",
+              "slots": [
+                4
+              ],
+              "marks": "z?",
+              "ink": 64,
+              "fibres": 71,
+              "level": 20,
+              "turn": false
+            },
+            {
+              "id": "G",
+              "words": "the gates opened.",
+              "slots": [
+                5
+              ],
+              "marks": "r$",
+              "ink": 63,
+              "fibres": 59,
+              "level": 16,
+              "turn": false
+            },
+            {
+              "id": "H",
+              "words": "the gates opened.",
+              "slots": [
+                5
+              ],
+              "marks": "s$",
+              "ink": 17,
+              "fibres": 26,
+              "level": 6,
+              "turn": false
+            }
+          ],
+          "cards": [
+            {
+              "box": "Salt",
+              "yes": true,
+              "kind": "upper",
+              "a": "Q",
+              "b": ""
+            },
+            {
+              "box": "Salt",
+              "yes": true,
+              "kind": "same",
+              "a": "G",
+              "b": "P"
+            },
+            {
+              "box": "Salt",
+              "yes": false,
+              "kind": "upper",
+              "a": "D",
+              "b": ""
+            }
+          ],
+          "tests": [
+            {
+              "id": "L1",
+              "cost": 1,
+              "patches": [
+                "N1"
+              ],
+              "kind": "upper",
+              "a": "I",
+              "b": ""
+            },
+            {
+              "id": "L2",
+              "cost": 1,
+              "patches": [
+                "H1"
+              ],
+              "kind": "same",
+              "a": "N",
+              "b": "H"
+            },
+            {
+              "id": "L3",
+              "cost": 1,
+              "patches": [
+                "Q1"
+              ],
+              "kind": "same",
+              "a": "Q",
+              "b": "G"
+            },
+            {
+              "id": "L4",
+              "cost": 1,
+              "patches": [
+                "D2"
+              ],
+              "kind": "turned",
+              "a": "D",
+              "b": ""
+            }
+          ]
+        },
+        "model": {
+          "version": "logit-2",
+          "source": "data/archive.json",
+          "batches": "1-75",
+          "features": [
+            "bias",
+            "ink/100",
+            "fibres/100",
+            "gap/25"
+          ],
+          "epochs": 160,
+          "rate": 0.025,
+          "order": "file",
+          "w": [
+            -2.9197791554189574,
+            4.004478146755361,
+            3.3840057906993364,
+            -2.2948554640453165
+          ],
+          "developmentBrier": 0.18463799526430325,
+          "trainingRows": 1350
+        }
+      },
+      "phase": "Study",
+      "version": 3,
+      "pending": "",
+      "budget": 2,
+      "readings": [
+        {
+          "test": "L1",
+          "answer": "yes",
+          "revision": 1
+        }
+      ]
+    },
+    "at": "2027-01-01T06:15:08.707Z"
+  },
+  {
+    "seq": 100386,
+    "folio": "ash-1798784107",
+    "version": 4,
+    "actor": "curator",
+    "key": "749f0f6b-1d54-4185-9051-d549c05dfb76",
+    "command": {
+      "key": "749f0f6b-1d54-4185-9051-d549c05dfb76",
+      "version": 3,
+      "action": "authorise",
+      "test": "L2"
+    },
+    "snapshot": {
+      "archive": {
+        "collection": {
+          "name": "The Ash Copy",
+          "length": 6,
+          "budget": 3,
+          "allowance": 0,
+          "fragments": [
+            {
+              "id": "A",
+              "words": "At dawn,",
+              "slots": [
+                0
+              ],
+              "marks": "^a",
+              "ink": 12,
+              "fibres": 21,
+              "level": 2,
+              "turn": false
+            },
+            {
+              "id": "B",
+              "words": "At dusk,",
+              "slots": [
+                0
+              ],
+              "marks": "^b",
+              "ink": 71,
+              "fibres": 79,
+              "level": 17,
+              "turn": false
+            },
+            {
+              "id": "Q",
+              "words": "the queen",
+              "slots": [
+                1
+              ],
+              "marks": "?x",
+              "ink": 20,
+              "fibres": 28,
+              "level": 3,
+              "turn": false
+            },
+            {
+              "id": "W",
+              "words": "the warden",
+              "slots": [
+                1
+              ],
+              "marks": "?x",
+              "ink": 74,
+              "fibres": 56,
+              "level": 16,
+              "turn": false
+            },
+            {
+              "id": "D",
+              "words": "did",
+              "slots": [
+                2
+              ],
+              "marks": "x?",
+              "ink": 36,
+              "fibres": 18,
+              "level": 9,
+              "turn": false
+            },
+            {
+              "id": "E",
+              "words": "did",
+              "slots": [
+                2
+              ],
+              "marks": "x?",
+              "ink": 57,
+              "fibres": 41,
+              "level": 12,
+              "turn": false
+            },
+            {
+              "id": "N",
+              "words": "not",
+              "slots": [
+                3
+              ],
+              "marks": "?z",
+              "ink": 52,
+              "fibres": 63,
+              "level": 14,
+              "turn": false
+            },
+            {
+              "id": "I",
+              "words": "indeed",
+              "slots": [
+                3
+              ],
+              "marks": "?z",
+              "ink": 31,
+              "fibres": 27,
+              "level": 10,
+              "turn": false
+            },
+            {
+              "id": "O",
+              "words": "order",
+              "slots": [
+                4
+              ],
+              "marks": "z?",
+              "ink": 44,
+              "fibres": 37,
+              "level": 11,
+              "turn": false
+            },
+            {
+              "id": "P",
+              "words": "order",
+              "slots": [
+                4
+              ],
+              "marks": "z?",
+              "ink": 64,
+              "fibres": 71,
+              "level": 20,
+              "turn": false
+            },
+            {
+              "id": "G",
+              "words": "the gates opened.",
+              "slots": [
+                5
+              ],
+              "marks": "r$",
+              "ink": 63,
+              "fibres": 59,
+              "level": 16,
+              "turn": false
+            },
+            {
+              "id": "H",
+              "words": "the gates opened.",
+              "slots": [
+                5
+              ],
+              "marks": "s$",
+              "ink": 17,
+              "fibres": 26,
+              "level": 6,
+              "turn": false
+            }
+          ],
+          "cards": [
+            {
+              "box": "Salt",
+              "yes": true,
+              "kind": "upper",
+              "a": "Q",
+              "b": ""
+            },
+            {
+              "box": "Salt",
+              "yes": true,
+              "kind": "same",
+              "a": "G",
+              "b": "P"
+            },
+            {
+              "box": "Salt",
+              "yes": false,
+              "kind": "upper",
+              "a": "D",
+              "b": ""
+            }
+          ],
+          "tests": [
+            {
+              "id": "L1",
+              "cost": 1,
+              "patches": [
+                "N1"
+              ],
+              "kind": "upper",
+              "a": "I",
+              "b": ""
+            },
+            {
+              "id": "L2",
+              "cost": 1,
+              "patches": [
+                "H1"
+              ],
+              "kind": "same",
+              "a": "N",
+              "b": "H"
+            },
+            {
+              "id": "L3",
+              "cost": 1,
+              "patches": [
+                "Q1"
+              ],
+              "kind": "same",
+              "a": "Q",
+              "b": "G"
+            },
+            {
+              "id": "L4",
+              "cost": 1,
+              "patches": [
+                "D2"
+              ],
+              "kind": "turned",
+              "a": "D",
+              "b": ""
+            }
+          ]
+        },
+        "model": {
+          "version": "logit-2",
+          "source": "data/archive.json",
+          "batches": "1-75",
+          "features": [
+            "bias",
+            "ink/100",
+            "fibres/100",
+            "gap/25"
+          ],
+          "epochs": 160,
+          "rate": 0.025,
+          "order": "file",
+          "w": [
+            -2.9197791554189574,
+            4.004478146755361,
+            3.3840057906993364,
+            -2.2948554640453165
+          ],
+          "developmentBrier": 0.18463799526430325,
+          "trainingRows": 1350
+        }
+      },
+      "phase": "Pending",
+      "version": 4,
+      "pending": "L2",
+      "budget": 1,
+      "readings": [
+        {
+          "test": "L1",
+          "answer": "yes",
+          "revision": 1
+        }
+      ]
+    },
+    "at": "2027-01-01T06:15:08.921Z"
+  },
+  {
+    "seq": 100387,
+    "folio": "ash-1798784107",
+    "version": 5,
+    "actor": "examiner",
+    "key": "5e98d383-4a30-4c36-b92a-ccea9bb8fc6d",
+    "command": {
+      "key": "5e98d383-4a30-4c36-b92a-ccea9bb8fc6d",
+      "version": 4,
+      "action": "record",
+      "test": "L2",
+      "answer": "yes"
+    },
+    "snapshot": {
+      "archive": {
+        "collection": {
+          "name": "The Ash Copy",
+          "length": 6,
+          "budget": 3,
+          "allowance": 0,
+          "fragments": [
+            {
+              "id": "A",
+              "words": "At dawn,",
+              "slots": [
+                0
+              ],
+              "marks": "^a",
+              "ink": 12,
+              "fibres": 21,
+              "level": 2,
+              "turn": false
+            },
+            {
+              "id": "B",
+              "words": "At dusk,",
+              "slots": [
+                0
+              ],
+              "marks": "^b",
+              "ink": 71,
+              "fibres": 79,
+              "level": 17,
+              "turn": false
+            },
+            {
+              "id": "Q",
+              "words": "the queen",
+              "slots": [
+                1
+              ],
+              "marks": "?x",
+              "ink": 20,
+              "fibres": 28,
+              "level": 3,
+              "turn": false
+            },
+            {
+              "id": "W",
+              "words": "the warden",
+              "slots": [
+                1
+              ],
+              "marks": "?x",
+              "ink": 74,
+              "fibres": 56,
+              "level": 16,
+              "turn": false
+            },
+            {
+              "id": "D",
+              "words": "did",
+              "slots": [
+                2
+              ],
+              "marks": "x?",
+              "ink": 36,
+              "fibres": 18,
+              "level": 9,
+              "turn": false
+            },
+            {
+              "id": "E",
+              "words": "did",
+              "slots": [
+                2
+              ],
+              "marks": "x?",
+              "ink": 57,
+              "fibres": 41,
+              "level": 12,
+              "turn": false
+            },
+            {
+              "id": "N",
+              "words": "not",
+              "slots": [
+                3
+              ],
+              "marks": "?z",
+              "ink": 52,
+              "fibres": 63,
+              "level": 14,
+              "turn": false
+            },
+            {
+              "id": "I",
+              "words": "indeed",
+              "slots": [
+                3
+              ],
+              "marks": "?z",
+              "ink": 31,
+              "fibres": 27,
+              "level": 10,
+              "turn": false
+            },
+            {
+              "id": "O",
+              "words": "order",
+              "slots": [
+                4
+              ],
+              "marks": "z?",
+              "ink": 44,
+              "fibres": 37,
+              "level": 11,
+              "turn": false
+            },
+            {
+              "id": "P",
+              "words": "order",
+              "slots": [
+                4
+              ],
+              "marks": "z?",
+              "ink": 64,
+              "fibres": 71,
+              "level": 20,
+              "turn": false
+            },
+            {
+              "id": "G",
+              "words": "the gates opened.",
+              "slots": [
+                5
+              ],
+              "marks": "r$",
+              "ink": 63,
+              "fibres": 59,
+              "level": 16,
+              "turn": false
+            },
+            {
+              "id": "H",
+              "words": "the gates opened.",
+              "slots": [
+                5
+              ],
+              "marks": "s$",
+              "ink": 17,
+              "fibres": 26,
+              "level": 6,
+              "turn": false
+            }
+          ],
+          "cards": [
+            {
+              "box": "Salt",
+              "yes": true,
+              "kind": "upper",
+              "a": "Q",
+              "b": ""
+            },
+            {
+              "box": "Salt",
+              "yes": true,
+              "kind": "same",
+              "a": "G",
+              "b": "P"
+            },
+            {
+              "box": "Salt",
+              "yes": false,
+              "kind": "upper",
+              "a": "D",
+              "b": ""
+            }
+          ],
+          "tests": [
+            {
+              "id": "L1",
+              "cost": 1,
+              "patches": [
+                "N1"
+              ],
+              "kind": "upper",
+              "a": "I",
+              "b": ""
+            },
+            {
+              "id": "L2",
+              "cost": 1,
+              "patches": [
+                "H1"
+              ],
+              "kind": "same",
+              "a": "N",
+              "b": "H"
+            },
+            {
+              "id": "L3",
+              "cost": 1,
+              "patches": [
+                "Q1"
+              ],
+              "kind": "same",
+              "a": "Q",
+              "b": "G"
+            },
+            {
+              "id": "L4",
+              "cost": 1,
+              "patches": [
+                "D2"
+              ],
+              "kind": "turned",
+              "a": "D",
+              "b": ""
+            }
+          ]
+        },
+        "model": {
+          "version": "logit-2",
+          "source": "data/archive.json",
+          "batches": "1-75",
+          "features": [
+            "bias",
+            "ink/100",
+            "fibres/100",
+            "gap/25"
+          ],
+          "epochs": 160,
+          "rate": 0.025,
+          "order": "file",
+          "w": [
+            -2.9197791554189574,
+            4.004478146755361,
+            3.3840057906993364,
+            -2.2948554640453165
+          ],
+          "developmentBrier": 0.18463799526430325,
+          "trainingRows": 1350
+        }
+      },
+      "phase": "Study",
+      "version": 5,
+      "pending": "",
+      "budget": 1,
+      "readings": [
+        {
+          "test": "L1",
+          "answer": "yes",
+          "revision": 1
+        },
+        {
+          "test": "L2",
+          "answer": "yes",
+          "revision": 1
+        }
+      ]
+    },
+    "at": "2027-01-01T06:15:08.955Z"
+  },
+  {
+    "seq": 100388,
+    "folio": "ash-1798784107",
+    "version": 6,
+    "actor": "curator",
+    "key": "44864b8a-9559-455e-ac19-267824de70ed",
+    "command": {
+      "key": "44864b8a-9559-455e-ac19-267824de70ed",
+      "version": 5,
+      "action": "authorise",
+      "test": "L3"
+    },
+    "snapshot": {
+      "archive": {
+        "collection": {
+          "name": "The Ash Copy",
+          "length": 6,
+          "budget": 3,
+          "allowance": 0,
+          "fragments": [
+            {
+              "id": "A",
+              "words": "At dawn,",
+              "slots": [
+                0
+              ],
+              "marks": "^a",
+              "ink": 12,
+              "fibres": 21,
+              "level": 2,
+              "turn": false
+            },
+            {
+              "id": "B",
+              "words": "At dusk,",
+              "slots": [
+                0
+              ],
+              "marks": "^b",
+              "ink": 71,
+              "fibres": 79,
+              "level": 17,
+              "turn": false
+            },
+            {
+              "id": "Q",
+              "words": "the queen",
+              "slots": [
+                1
+              ],
+              "marks": "?x",
+              "ink": 20,
+              "fibres": 28,
+              "level": 3,
+              "turn": false
+            },
+            {
+              "id": "W",
+              "words": "the warden",
+              "slots": [
+                1
+              ],
+              "marks": "?x",
+              "ink": 74,
+              "fibres": 56,
+              "level": 16,
+              "turn": false
+            },
+            {
+              "id": "D",
+              "words": "did",
+              "slots": [
+                2
+              ],
+              "marks": "x?",
+              "ink": 36,
+              "fibres": 18,
+              "level": 9,
+              "turn": false
+            },
+            {
+              "id": "E",
+              "words": "did",
+              "slots": [
+                2
+              ],
+              "marks": "x?",
+              "ink": 57,
+              "fibres": 41,
+              "level": 12,
+              "turn": false
+            },
+            {
+              "id": "N",
+              "words": "not",
+              "slots": [
+                3
+              ],
+              "marks": "?z",
+              "ink": 52,
+              "fibres": 63,
+              "level": 14,
+              "turn": false
+            },
+            {
+              "id": "I",
+              "words": "indeed",
+              "slots": [
+                3
+              ],
+              "marks": "?z",
+              "ink": 31,
+              "fibres": 27,
+              "level": 10,
+              "turn": false
+            },
+            {
+              "id": "O",
+              "words": "order",
+              "slots": [
+                4
+              ],
+              "marks": "z?",
+              "ink": 44,
+              "fibres": 37,
+              "level": 11,
+              "turn": false
+            },
+            {
+              "id": "P",
+              "words": "order",
+              "slots": [
+                4
+              ],
+              "marks": "z?",
+              "ink": 64,
+              "fibres": 71,
+              "level": 20,
+              "turn": false
+            },
+            {
+              "id": "G",
+              "words": "the gates opened.",
+              "slots": [
+                5
+              ],
+              "marks": "r$",
+              "ink": 63,
+              "fibres": 59,
+              "level": 16,
+              "turn": false
+            },
+            {
+              "id": "H",
+              "words": "the gates opened.",
+              "slots": [
+                5
+              ],
+              "marks": "s$",
+              "ink": 17,
+              "fibres": 26,
+              "level": 6,
+              "turn": false
+            }
+          ],
+          "cards": [
+            {
+              "box": "Salt",
+              "yes": true,
+              "kind": "upper",
+              "a": "Q",
+              "b": ""
+            },
+            {
+              "box": "Salt",
+              "yes": true,
+              "kind": "same",
+              "a": "G",
+              "b": "P"
+            },
+            {
+              "box": "Salt",
+              "yes": false,
+              "kind": "upper",
+              "a": "D",
+              "b": ""
+            }
+          ],
+          "tests": [
+            {
+              "id": "L1",
+              "cost": 1,
+              "patches": [
+                "N1"
+              ],
+              "kind": "upper",
+              "a": "I",
+              "b": ""
+            },
+            {
+              "id": "L2",
+              "cost": 1,
+              "patches": [
+                "H1"
+              ],
+              "kind": "same",
+              "a": "N",
+              "b": "H"
+            },
+            {
+              "id": "L3",
+              "cost": 1,
+              "patches": [
+                "Q1"
+              ],
+              "kind": "same",
+              "a": "Q",
+              "b": "G"
+            },
+            {
+              "id": "L4",
+              "cost": 1,
+              "patches": [
+                "D2"
+              ],
+              "kind": "turned",
+              "a": "D",
+              "b": ""
+            }
+          ]
+        },
+        "model": {
+          "version": "logit-2",
+          "source": "data/archive.json",
+          "batches": "1-75",
+          "features": [
+            "bias",
+            "ink/100",
+            "fibres/100",
+            "gap/25"
+          ],
+          "epochs": 160,
+          "rate": 0.025,
+          "order": "file",
+          "w": [
+            -2.9197791554189574,
+            4.004478146755361,
+            3.3840057906993364,
+            -2.2948554640453165
+          ],
+          "developmentBrier": 0.18463799526430325,
+          "trainingRows": 1350
+        }
+      },
+      "phase": "Pending",
+      "version": 6,
+      "pending": "L3",
+      "budget": 0,
+      "readings": [
+        {
+          "test": "L1",
+          "answer": "yes",
+          "revision": 1
+        },
+        {
+          "test": "L2",
+          "answer": "yes",
+          "revision": 1
+        }
+      ]
+    },
+    "at": "2027-01-01T06:15:08.989Z"
+  },
+  {
+    "seq": 100389,
+    "folio": "ash-1798784107",
+    "version": 7,
+    "actor": "examiner",
+    "key": "511938ab-1425-4d5d-9275-33982bc9c799",
+    "command": {
+      "key": "511938ab-1425-4d5d-9275-33982bc9c799",
+      "version": 6,
+      "action": "record",
+      "test": "L3",
+      "answer": "no"
+    },
+    "snapshot": {
+      "archive": {
+        "collection": {
+          "name": "The Ash Copy",
+          "length": 6,
+          "budget": 3,
+          "allowance": 0,
+          "fragments": [
+            {
+              "id": "A",
+              "words": "At dawn,",
+              "slots": [
+                0
+              ],
+              "marks": "^a",
+              "ink": 12,
+              "fibres": 21,
+              "level": 2,
+              "turn": false
+            },
+            {
+              "id": "B",
+              "words": "At dusk,",
+              "slots": [
+                0
+              ],
+              "marks": "^b",
+              "ink": 71,
+              "fibres": 79,
+              "level": 17,
+              "turn": false
+            },
+            {
+              "id": "Q",
+              "words": "the queen",
+              "slots": [
+                1
+              ],
+              "marks": "?x",
+              "ink": 20,
+              "fibres": 28,
+              "level": 3,
+              "turn": false
+            },
+            {
+              "id": "W",
+              "words": "the warden",
+              "slots": [
+                1
+              ],
+              "marks": "?x",
+              "ink": 74,
+              "fibres": 56,
+              "level": 16,
+              "turn": false
+            },
+            {
+              "id": "D",
+              "words": "did",
+              "slots": [
+                2
+              ],
+              "marks": "x?",
+              "ink": 36,
+              "fibres": 18,
+              "level": 9,
+              "turn": false
+            },
+            {
+              "id": "E",
+              "words": "did",
+              "slots": [
+                2
+              ],
+              "marks": "x?",
+              "ink": 57,
+              "fibres": 41,
+              "level": 12,
+              "turn": false
+            },
+            {
+              "id": "N",
+              "words": "not",
+              "slots": [
+                3
+              ],
+              "marks": "?z",
+              "ink": 52,
+              "fibres": 63,
+              "level": 14,
+              "turn": false
+            },
+            {
+              "id": "I",
+              "words": "indeed",
+              "slots": [
+                3
+              ],
+              "marks": "?z",
+              "ink": 31,
+              "fibres": 27,
+              "level": 10,
+              "turn": false
+            },
+            {
+              "id": "O",
+              "words": "order",
+              "slots": [
+                4
+              ],
+              "marks": "z?",
+              "ink": 44,
+              "fibres": 37,
+              "level": 11,
+              "turn": false
+            },
+            {
+              "id": "P",
+              "words": "order",
+              "slots": [
+                4
+              ],
+              "marks": "z?",
+              "ink": 64,
+              "fibres": 71,
+              "level": 20,
+              "turn": false
+            },
+            {
+              "id": "G",
+              "words": "the gates opened.",
+              "slots": [
+                5
+              ],
+              "marks": "r$",
+              "ink": 63,
+              "fibres": 59,
+              "level": 16,
+              "turn": false
+            },
+            {
+              "id": "H",
+              "words": "the gates opened.",
+              "slots": [
+                5
+              ],
+              "marks": "s$",
+              "ink": 17,
+              "fibres": 26,
+              "level": 6,
+              "turn": false
+            }
+          ],
+          "cards": [
+            {
+              "box": "Salt",
+              "yes": true,
+              "kind": "upper",
+              "a": "Q",
+              "b": ""
+            },
+            {
+              "box": "Salt",
+              "yes": true,
+              "kind": "same",
+              "a": "G",
+              "b": "P"
+            },
+            {
+              "box": "Salt",
+              "yes": false,
+              "kind": "upper",
+              "a": "D",
+              "b": ""
+            }
+          ],
+          "tests": [
+            {
+              "id": "L1",
+              "cost": 1,
+              "patches": [
+                "N1"
+              ],
+              "kind": "upper",
+              "a": "I",
+              "b": ""
+            },
+            {
+              "id": "L2",
+              "cost": 1,
+              "patches": [
+                "H1"
+              ],
+              "kind": "same",
+              "a": "N",
+              "b": "H"
+            },
+            {
+              "id": "L3",
+              "cost": 1,
+              "patches": [
+                "Q1"
+              ],
+              "kind": "same",
+              "a": "Q",
+              "b": "G"
+            },
+            {
+              "id": "L4",
+              "cost": 1,
+              "patches": [
+                "D2"
+              ],
+              "kind": "turned",
+              "a": "D",
+              "b": ""
+            }
+          ]
+        },
+        "model": {
+          "version": "logit-2",
+          "source": "data/archive.json",
+          "batches": "1-75",
+          "features": [
+            "bias",
+            "ink/100",
+            "fibres/100",
+            "gap/25"
+          ],
+          "epochs": 160,
+          "rate": 0.025,
+          "order": "file",
+          "w": [
+            -2.9197791554189574,
+            4.004478146755361,
+            3.3840057906993364,
+            -2.2948554640453165
+          ],
+          "developmentBrier": 0.18463799526430325,
+          "trainingRows": 1350
+        }
+      },
+      "phase": "Study",
+      "version": 7,
+      "pending": "",
+      "budget": 0,
+      "readings": [
+        {
+          "test": "L1",
+          "answer": "yes",
+          "revision": 1
+        },
+        {
+          "test": "L2",
+          "answer": "yes",
+          "revision": 1
+        },
+        {
+          "test": "L3",
+          "answer": "no",
+          "revision": 1
+        }
+      ]
+    },
+    "at": "2027-01-01T06:15:09.013Z"
+  },
+  {
+    "seq": 100390,
+    "folio": "ash-1798784107",
+    "version": 8,
+    "actor": "examiner",
+    "key": "daaa8e33-cfe1-4fbb-938d-5bf6b4ed922d",
+    "command": {
+      "key": "daaa8e33-cfe1-4fbb-938d-5bf6b4ed922d",
+      "version": 7,
+      "action": "revise",
+      "test": "L3",
+      "answer": "yes",
+      "reason": "Second reading of the archived image."
+    },
+    "snapshot": {
+      "archive": {
+        "collection": {
+          "name": "The Ash Copy",
+          "length": 6,
+          "budget": 3,
+          "allowance": 0,
+          "fragments": [
+            {
+              "id": "A",
+              "words": "At dawn,",
+              "slots": [
+                0
+              ],
+              "marks": "^a",
+              "ink": 12,
+              "fibres": 21,
+              "level": 2,
+              "turn": false
+            },
+            {
+              "id": "B",
+              "words": "At dusk,",
+              "slots": [
+                0
+              ],
+              "marks": "^b",
+              "ink": 71,
+              "fibres": 79,
+              "level": 17,
+              "turn": false
+            },
+            {
+              "id": "Q",
+              "words": "the queen",
+              "slots": [
+                1
+              ],
+              "marks": "?x",
+              "ink": 20,
+              "fibres": 28,
+              "level": 3,
+              "turn": false
+            },
+            {
+              "id": "W",
+              "words": "the warden",
+              "slots": [
+                1
+              ],
+              "marks": "?x",
+              "ink": 74,
+              "fibres": 56,
+              "level": 16,
+              "turn": false
+            },
+            {
+              "id": "D",
+              "words": "did",
+              "slots": [
+                2
+              ],
+              "marks": "x?",
+              "ink": 36,
+              "fibres": 18,
+              "level": 9,
+              "turn": false
+            },
+            {
+              "id": "E",
+              "words": "did",
+              "slots": [
+                2
+              ],
+              "marks": "x?",
+              "ink": 57,
+              "fibres": 41,
+              "level": 12,
+              "turn": false
+            },
+            {
+              "id": "N",
+              "words": "not",
+              "slots": [
+                3
+              ],
+              "marks": "?z",
+              "ink": 52,
+              "fibres": 63,
+              "level": 14,
+              "turn": false
+            },
+            {
+              "id": "I",
+              "words": "indeed",
+              "slots": [
+                3
+              ],
+              "marks": "?z",
+              "ink": 31,
+              "fibres": 27,
+              "level": 10,
+              "turn": false
+            },
+            {
+              "id": "O",
+              "words": "order",
+              "slots": [
+                4
+              ],
+              "marks": "z?",
+              "ink": 44,
+              "fibres": 37,
+              "level": 11,
+              "turn": false
+            },
+            {
+              "id": "P",
+              "words": "order",
+              "slots": [
+                4
+              ],
+              "marks": "z?",
+              "ink": 64,
+              "fibres": 71,
+              "level": 20,
+              "turn": false
+            },
+            {
+              "id": "G",
+              "words": "the gates opened.",
+              "slots": [
+                5
+              ],
+              "marks": "r$",
+              "ink": 63,
+              "fibres": 59,
+              "level": 16,
+              "turn": false
+            },
+            {
+              "id": "H",
+              "words": "the gates opened.",
+              "slots": [
+                5
+              ],
+              "marks": "s$",
+              "ink": 17,
+              "fibres": 26,
+              "level": 6,
+              "turn": false
+            }
+          ],
+          "cards": [
+            {
+              "box": "Salt",
+              "yes": true,
+              "kind": "upper",
+              "a": "Q",
+              "b": ""
+            },
+            {
+              "box": "Salt",
+              "yes": true,
+              "kind": "same",
+              "a": "G",
+              "b": "P"
+            },
+            {
+              "box": "Salt",
+              "yes": false,
+              "kind": "upper",
+              "a": "D",
+              "b": ""
+            }
+          ],
+          "tests": [
+            {
+              "id": "L1",
+              "cost": 1,
+              "patches": [
+                "N1"
+              ],
+              "kind": "upper",
+              "a": "I",
+              "b": ""
+            },
+            {
+              "id": "L2",
+              "cost": 1,
+              "patches": [
+                "H1"
+              ],
+              "kind": "same",
+              "a": "N",
+              "b": "H"
+            },
+            {
+              "id": "L3",
+              "cost": 1,
+              "patches": [
+                "Q1"
+              ],
+              "kind": "same",
+              "a": "Q",
+              "b": "G"
+            },
+            {
+              "id": "L4",
+              "cost": 1,
+              "patches": [
+                "D2"
+              ],
+              "kind": "turned",
+              "a": "D",
+              "b": ""
+            }
+          ]
+        },
+        "model": {
+          "version": "logit-2",
+          "source": "data/archive.json",
+          "batches": "1-75",
+          "features": [
+            "bias",
+            "ink/100",
+            "fibres/100",
+            "gap/25"
+          ],
+          "epochs": 160,
+          "rate": 0.025,
+          "order": "file",
+          "w": [
+            -2.9197791554189574,
+            4.004478146755361,
+            3.3840057906993364,
+            -2.2948554640453165
+          ],
+          "developmentBrier": 0.18463799526430325,
+          "trainingRows": 1350
+        }
+      },
+      "phase": "Study",
+      "version": 8,
+      "pending": "",
+      "budget": 0,
+      "readings": [
+        {
+          "test": "L1",
+          "answer": "yes",
+          "revision": 1
+        },
+        {
+          "test": "L2",
+          "answer": "yes",
+          "revision": 1
+        },
+        {
+          "test": "L3",
+          "answer": "yes",
+          "revision": 2
+        }
+      ]
+    },
+    "at": "2027-01-01T06:15:09.037Z"
+  },
+  {
+    "seq": 100391,
+    "folio": "ash-1798784107",
+    "version": 9,
+    "actor": "curator",
+    "key": "4fb356e0-200d-4b9e-9d96-1f3ae25bc95c",
+    "command": {
+      "key": "4fb356e0-200d-4b9e-9d96-1f3ae25bc95c",
+      "version": 8,
+      "action": "submit"
+    },
+    "snapshot": {
+      "archive": {
+        "collection": {
+          "name": "The Ash Copy",
+          "length": 6,
+          "budget": 3,
+          "allowance": 0,
+          "fragments": [
+            {
+              "id": "A",
+              "words": "At dawn,",
+              "slots": [
+                0
+              ],
+              "marks": "^a",
+              "ink": 12,
+              "fibres": 21,
+              "level": 2,
+              "turn": false
+            },
+            {
+              "id": "B",
+              "words": "At dusk,",
+              "slots": [
+                0
+              ],
+              "marks": "^b",
+              "ink": 71,
+              "fibres": 79,
+              "level": 17,
+              "turn": false
+            },
+            {
+              "id": "Q",
+              "words": "the queen",
+              "slots": [
+                1
+              ],
+              "marks": "?x",
+              "ink": 20,
+              "fibres": 28,
+              "level": 3,
+              "turn": false
+            },
+            {
+              "id": "W",
+              "words": "the warden",
+              "slots": [
+                1
+              ],
+              "marks": "?x",
+              "ink": 74,
+              "fibres": 56,
+              "level": 16,
+              "turn": false
+            },
+            {
+              "id": "D",
+              "words": "did",
+              "slots": [
+                2
+              ],
+              "marks": "x?",
+              "ink": 36,
+              "fibres": 18,
+              "level": 9,
+              "turn": false
+            },
+            {
+              "id": "E",
+              "words": "did",
+              "slots": [
+                2
+              ],
+              "marks": "x?",
+              "ink": 57,
+              "fibres": 41,
+              "level": 12,
+              "turn": false
+            },
+            {
+              "id": "N",
+              "words": "not",
+              "slots": [
+                3
+              ],
+              "marks": "?z",
+              "ink": 52,
+              "fibres": 63,
+              "level": 14,
+              "turn": false
+            },
+            {
+              "id": "I",
+              "words": "indeed",
+              "slots": [
+                3
+              ],
+              "marks": "?z",
+              "ink": 31,
+              "fibres": 27,
+              "level": 10,
+              "turn": false
+            },
+            {
+              "id": "O",
+              "words": "order",
+              "slots": [
+                4
+              ],
+              "marks": "z?",
+              "ink": 44,
+              "fibres": 37,
+              "level": 11,
+              "turn": false
+            },
+            {
+              "id": "P",
+              "words": "order",
+              "slots": [
+                4
+              ],
+              "marks": "z?",
+              "ink": 64,
+              "fibres": 71,
+              "level": 20,
+              "turn": false
+            },
+            {
+              "id": "G",
+              "words": "the gates opened.",
+              "slots": [
+                5
+              ],
+              "marks": "r$",
+              "ink": 63,
+              "fibres": 59,
+              "level": 16,
+              "turn": false
+            },
+            {
+              "id": "H",
+              "words": "the gates opened.",
+              "slots": [
+                5
+              ],
+              "marks": "s$",
+              "ink": 17,
+              "fibres": 26,
+              "level": 6,
+              "turn": false
+            }
+          ],
+          "cards": [
+            {
+              "box": "Salt",
+              "yes": true,
+              "kind": "upper",
+              "a": "Q",
+              "b": ""
+            },
+            {
+              "box": "Salt",
+              "yes": true,
+              "kind": "same",
+              "a": "G",
+              "b": "P"
+            },
+            {
+              "box": "Salt",
+              "yes": false,
+              "kind": "upper",
+              "a": "D",
+              "b": ""
+            }
+          ],
+          "tests": [
+            {
+              "id": "L1",
+              "cost": 1,
+              "patches": [
+                "N1"
+              ],
+              "kind": "upper",
+              "a": "I",
+              "b": ""
+            },
+            {
+              "id": "L2",
+              "cost": 1,
+              "patches": [
+                "H1"
+              ],
+              "kind": "same",
+              "a": "N",
+              "b": "H"
+            },
+            {
+              "id": "L3",
+              "cost": 1,
+              "patches": [
+                "Q1"
+              ],
+              "kind": "same",
+              "a": "Q",
+              "b": "G"
+            },
+            {
+              "id": "L4",
+              "cost": 1,
+              "patches": [
+                "D2"
+              ],
+              "kind": "turned",
+              "a": "D",
+              "b": ""
+            }
+          ]
+        },
+        "model": {
+          "version": "logit-2",
+          "source": "data/archive.json",
+          "batches": "1-75",
+          "features": [
+            "bias",
+            "ink/100",
+            "fibres/100",
+            "gap/25"
+          ],
+          "epochs": 160,
+          "rate": 0.025,
+          "order": "file",
+          "w": [
+            -2.9197791554189574,
+            4.004478146755361,
+            3.3840057906993364,
+            -2.2948554640453165
+          ],
+          "developmentBrier": 0.18463799526430325,
+          "trainingRows": 1350
+        }
+      },
+      "phase": "Review",
+      "version": 9,
+      "pending": "",
+      "budget": 0,
+      "readings": [
+        {
+          "test": "L1",
+          "answer": "yes",
+          "revision": 1
+        },
+        {
+          "test": "L2",
+          "answer": "yes",
+          "revision": 1
+        },
+        {
+          "test": "L3",
+          "answer": "yes",
+          "revision": 2
+        }
+      ]
+    },
+    "at": "2027-01-01T06:15:09.053Z"
+  },
+  {
+    "seq": 100392,
+    "folio": "ash-1798784107",
+    "version": 10,
+    "actor": "historian",
+    "key": "a46f5d8a-b6d0-4ac8-9fcb-d17812c21976",
+    "command": {
+      "key": "a46f5d8a-b6d0-4ac8-9fcb-d17812c21976",
+      "version": 9,
+      "action": "publish"
+    },
+    "snapshot": {
+      "archive": {
+        "collection": {
+          "name": "The Ash Copy",
+          "length": 6,
+          "budget": 3,
+          "allowance": 0,
+          "fragments": [
+            {
+              "id": "A",
+              "words": "At dawn,",
+              "slots": [
+                0
+              ],
+              "marks": "^a",
+              "ink": 12,
+              "fibres": 21,
+              "level": 2,
+              "turn": false
+            },
+            {
+              "id": "B",
+              "words": "At dusk,",
+              "slots": [
+                0
+              ],
+              "marks": "^b",
+              "ink": 71,
+              "fibres": 79,
+              "level": 17,
+              "turn": false
+            },
+            {
+              "id": "Q",
+              "words": "the queen",
+              "slots": [
+                1
+              ],
+              "marks": "?x",
+              "ink": 20,
+              "fibres": 28,
+              "level": 3,
+              "turn": false
+            },
+            {
+              "id": "W",
+              "words": "the warden",
+              "slots": [
+                1
+              ],
+              "marks": "?x",
+              "ink": 74,
+              "fibres": 56,
+              "level": 16,
+              "turn": false
+            },
+            {
+              "id": "D",
+              "words": "did",
+              "slots": [
+                2
+              ],
+              "marks": "x?",
+              "ink": 36,
+              "fibres": 18,
+              "level": 9,
+              "turn": false
+            },
+            {
+              "id": "E",
+              "words": "did",
+              "slots": [
+                2
+              ],
+              "marks": "x?",
+              "ink": 57,
+              "fibres": 41,
+              "level": 12,
+              "turn": false
+            },
+            {
+              "id": "N",
+              "words": "not",
+              "slots": [
+                3
+              ],
+              "marks": "?z",
+              "ink": 52,
+              "fibres": 63,
+              "level": 14,
+              "turn": false
+            },
+            {
+              "id": "I",
+              "words": "indeed",
+              "slots": [
+                3
+              ],
+              "marks": "?z",
+              "ink": 31,
+              "fibres": 27,
+              "level": 10,
+              "turn": false
+            },
+            {
+              "id": "O",
+              "words": "order",
+              "slots": [
+                4
+              ],
+              "marks": "z?",
+              "ink": 44,
+              "fibres": 37,
+              "level": 11,
+              "turn": false
+            },
+            {
+              "id": "P",
+              "words": "order",
+              "slots": [
+                4
+              ],
+              "marks": "z?",
+              "ink": 64,
+              "fibres": 71,
+              "level": 20,
+              "turn": false
+            },
+            {
+              "id": "G",
+              "words": "the gates opened.",
+              "slots": [
+                5
+              ],
+              "marks": "r$",
+              "ink": 63,
+              "fibres": 59,
+              "level": 16,
+              "turn": false
+            },
+            {
+              "id": "H",
+              "words": "the gates opened.",
+              "slots": [
+                5
+              ],
+              "marks": "s$",
+              "ink": 17,
+              "fibres": 26,
+              "level": 6,
+              "turn": false
+            }
+          ],
+          "cards": [
+            {
+              "box": "Salt",
+              "yes": true,
+              "kind": "upper",
+              "a": "Q",
+              "b": ""
+            },
+            {
+              "box": "Salt",
+              "yes": true,
+              "kind": "same",
+              "a": "G",
+              "b": "P"
+            },
+            {
+              "box": "Salt",
+              "yes": false,
+              "kind": "upper",
+              "a": "D",
+              "b": ""
+            }
+          ],
+          "tests": [
+            {
+              "id": "L1",
+              "cost": 1,
+              "patches": [
+                "N1"
+              ],
+              "kind": "upper",
+              "a": "I",
+              "b": ""
+            },
+            {
+              "id": "L2",
+              "cost": 1,
+              "patches": [
+                "H1"
+              ],
+              "kind": "same",
+              "a": "N",
+              "b": "H"
+            },
+            {
+              "id": "L3",
+              "cost": 1,
+              "patches": [
+                "Q1"
+              ],
+              "kind": "same",
+              "a": "Q",
+              "b": "G"
+            },
+            {
+              "id": "L4",
+              "cost": 1,
+              "patches": [
+                "D2"
+              ],
+              "kind": "turned",
+              "a": "D",
+              "b": ""
+            }
+          ]
+        },
+        "model": {
+          "version": "logit-2",
+          "source": "data/archive.json",
+          "batches": "1-75",
+          "features": [
+            "bias",
+            "ink/100",
+            "fibres/100",
+            "gap/25"
+          ],
+          "epochs": 160,
+          "rate": 0.025,
+          "order": "file",
+          "w": [
+            -2.9197791554189574,
+            4.004478146755361,
+            3.3840057906993364,
+            -2.2948554640453165
+          ],
+          "developmentBrier": 0.18463799526430325,
+          "trainingRows": 1350
+        }
+      },
+      "phase": "Published",
+      "version": 10,
+      "pending": "",
+      "budget": 0,
+      "readings": [
+        {
+          "test": "L1",
+          "answer": "yes",
+          "revision": 1
+        },
+        {
+          "test": "L2",
+          "answer": "yes",
+          "revision": 1
+        },
+        {
+          "test": "L3",
+          "answer": "yes",
+          "revision": 2
+        }
+      ]
+    },
+    "at": "2027-01-01T06:15:09.084Z"
+  }
+]

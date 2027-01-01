@@ -148,3 +148,104 @@ p {
     break-inside: avoid;
   }
 }
+body {
+  background: linear-gradient(105deg, #f7f5ee, #f1ecdf);
+  min-height: 100vh;
+  border-top: 5px solid #174940;
+}
+.auth {
+  background: #fffcf5;
+  border: 1px solid #d9cfba;
+  box-shadow: 0 22px 60px #35261412;
+  padding: clamp(18px, 4vw, 42px);
+  border-top: 6px double #a17b46;
+}
+.auth small,
+header b,
+.metrics small {
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  font-size: 0.73rem;
+  color: #715029;
+}
+.auth h1 {
+  color: #174940;
+}
+.studio {
+  background: #fffdf7;
+  padding: 1rem;
+  border: 1px solid #cfc5b1;
+  overflow-wrap: anywhere;
+}
+.strips {
+  display: flex;
+  gap: 0.32rem;
+  align-items: stretch;
+  margin: 0.6rem 0;
+  flex-wrap: wrap;
+}
+.strips b {
+  align-self: center;
+  width: 4em;
+}
+.strips button {
+  flex: 1 1 115px;
+  color: #2b372f;
+  background: #f0e7cf;
+  border: 1px solid #c1ac80;
+  border-radius: 2px;
+  font: 1.13rem Georgia;
+  text-align: left;
+}
+.strips small {
+  display: block;
+  font: 12px monospace;
+  color: #79582e;
+  margin-bottom: 5px;
+}
+.strips button[aria-pressed="true"],
+.strips button:hover {
+  outline: 2px solid #98552b;
+  background: #ffedbb;
+}
+button:focus-visible,
+a:focus-visible {
+  outline: 3px solid #cf8432;
+  outline-offset: 3px;
+}
+@media (max-width: 580px) {
+  .metrics {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .metrics > div {
+    padding: 0.55rem;
+  }
+  .metrics strong {
+    font-size: 1.18rem;
+  }
+  .strips b {
+    width: 100%;
+  }
+  nav {
+    gap: 0.6rem;
+    font-size: 0.92rem;
+  }
+  td,
+  th {
+    font-size: 0.78rem;
+    padding: 0.3rem 0.15rem;
+  }
+  button {
+    padding: 0.42rem;
+  }
+  .auth {
+    margin: 6vh auto;
+  }
+  header form {
+    display: flex;
+    max-width: 100%;
+  }
+  header input {
+    min-width: 0;
+  }
+}

@@ -5,6 +5,8 @@ x-api: &api
     DATABASE_URL: postgres://evidence:${DB_PASSWORD:?}@db:5432/evidence
     REDIS_URL: redis://cache:6379
     JWT_SECRET: ${JWT_SECRET:?}
+    RELEASE_ID: ${RELEASE_ID:-local}
+    COLLECTION: ${COLLECTION:-flood}
     CURATOR_PASSWORD: ${CURATOR_PASSWORD:?}
     EXAMINER_PASSWORD: ${EXAMINER_PASSWORD:?}
     HISTORIAN_PASSWORD: ${HISTORIAN_PASSWORD:?}
@@ -28,6 +30,7 @@ services:
     volumes:
       - pg:/var/lib/postgresql/data
       - ./ops/schema.sql:/docker-entrypoint-initdb.d/01.sql:ro
+      - ./ops/002.sql:/docker-entrypoint-initdb.d/02.sql:ro
     healthcheck:
       test: ["CMD-SHELL","pg_isready -U evidence -d evidence -h 127.0.0.1"]
       interval: 3s
@@ -45,7 +48,9 @@ services:
       west: {condition: service_healthy}
   prometheus:
     image: prom/prometheus:v3.5.0
-    volumes: ["./ops/prometheus.yml:/etc/prometheus/prometheus.yml:ro"]
+    volumes:
+      - ./ops/prometheus.yml:/etc/prometheus/prometheus.yml:ro
+      - ./ops/alerts.yml:/etc/prometheus/alerts.yml:ro
     ports: ["127.0.0.1:9090:9090"]
   grafana:
     image: grafana/grafana:12.1.0
@@ -58,4 +63,3 @@ services:
       - ./ops/board.json:/var/lib/grafana/dashboards/board.json:ro
 volumes:
   pg:
-

@@ -64,9 +64,9 @@ Use Docker with Compose v2. In a fresh working copy run these commands.
     docker compose up --no-build -d --wait
     docker compose ps
 
-Setup generates an untracked .env file once. Use its role passwords for the network profile. The NGINX address is http://127.0.0.1:8080/. The two services use PostgreSQL and Redis. Open Grafana at http://127.0.0.1:3100/ using admin and GRAFANA_PASSWORD. Open the Palimpsest dashboard. Prometheus runs at http://127.0.0.1:9090/. PostgreSQL runs ops/schema.sql when its named volume is first created. Stop the stack with docker compose down to retain the database.
+Setup generates an untracked .env file once. Use its role passwords for the network profile. The NGINX address is http://127.0.0.1:18080/. The two services use PostgreSQL and Redis. Open Grafana at http://127.0.0.1:3100/ using admin and GRAFANA_PASSWORD. Open the Palimpsest dashboard. Prometheus runs at http://127.0.0.1:9090/. PostgreSQL runs ops/schema.sql when its named volume is first created. Stop the stack with docker compose down to retain the database.
 
-Set BASE_URL to http://127.0.0.1:8080 using export BASE_URL=http://127.0.0.1:8080 in bash or $env:BASE_URL="http://127.0.0.1:8080" in PowerShell. Run network clients as follows.
+Set BASE_URL to http://127.0.0.1:18080 using export BASE_URL=http://127.0.0.1:18080 in bash or $env:BASE_URL="http://127.0.0.1:18080" in PowerShell. Run network clients as follows.
 
     node --env-file=.env scripts/rehearsal.cjs
     node --env-file=.env scripts/field.cjs
@@ -77,3 +77,28 @@ Set BASE_URL to http://127.0.0.1:8080 using export BASE_URL=http://127.0.0.1:808
 Retain .github when importing the repository. GitHub Actions uses GHCR on main. Use a private repository with package publishing permission. Configure the archive environment with approvals and an isolated trusted Linux runner labelled palimpsest with Docker Compose, curl and registry pull access. RELEASE_DIR points to a private directory outside the checkout with a separately generated .env. Set ENABLE_RELEASE to yes only on the intended repository. The script uses the palimpsest Compose project and the local ports above.
 
 Use an isolated lab environment. Exclude private credentials, access tokens, development databases and dependency folders from submissions.
+
+## Release R2 • Windows fast path
+
+Use the existing feature branch and extract the contents over the supplied starter, preserving .git and .env. In the directory with package.json run:
+
+    node scripts/launch.cjs --rotate-curator
+
+This builds the local TypeScript replay tool, rebuilds Docker, preserves the PostgreSQL volume, applies migration 002, restarts services, authenticates all three roles and verifies version 7. The console prints a fresh study URL and the published hearing URL. Use the three passwords privately from .env. Only use the rotate option on first launch after the 8080 collision. The main app is at http://127.0.0.1:18080. The public health reply must identify palimpsest-r2. Do not expose or submit .env.
+
+In Windows PowerShell from the same folder:
+
+    $env:BASE_URL="http://127.0.0.1:18080"
+    node --env-file=.env scripts/integration.cjs
+    node --env-file=.env scripts/load.cjs
+    node --env-file=.env scripts/load.cjs --interrupt
+    node scripts/oracle.cjs data/flood.json evidence/lab-journal.json 7
+    powershell.exe -NoProfile -File ops/ash.ps1
+
+Only run the interruption exercise on this isolated stack. It stops west, waits for an alert window, starts west and reloads NGINX. If interrupted manually run docker compose start west and docker compose exec -T edge nginx -s reload. Watch http://127.0.0.1:9090/alerts and the dashboard at http://127.0.0.1:3100. Save your own dashboard capture in evidence. The load commands replace healthy.json and interrupted.json with your lab runs. Retain the original ZIP to preserve reference results. Use Git Bash from this project to run bash ops/restore.sh after launch. The second database container has no network and is removed when the comparison ends.
+
+Browser checks require Python, pip install playwright and python -m playwright install chromium. Run python scripts/browser.py after launch. For a separate local Ash rehearsal, the helper uses SQL.js on port 3002. For a PostgreSQL Ash deployment use a separate Compose project on an isolated host with COLLECTION=ash and a new data volume, and run scripts/field.cjs data/appeal.json appeal using .env. Do not mix collections in a shared demonstration.
+
+Folio deep links use /?folio=demo&at=3#/ledger or /?folio=demo#/lab. Read-only analysis accepts ?at=3&omit=T4 or ?allowance=0. Check accepts POST with a key and optional ?at=3. In Postman set base, folio, role and password locally, then sign in again whenever the desk changes. Never export filled credentials.
+
+CI checks pull requests. A successful main run publishes the tested image to GHCR. ENABLE_RELEASE=yes allows staging then archive on separate trusted runners carrying the matching environment label plus palimpsest. Each environment must supply RELEASE_DIR and a private .env. Require reviewer approval on archive. In isolation keep a working active digest, try a deliberately unhealthy test image and capture the restored digest, health and replay. A missing registry image fails before replacement. Never claim an approval or rollback without the run log.
